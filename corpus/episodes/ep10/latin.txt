@@ -1,0 +1,278 @@
+# Historica Narratio (Vienna, 1665) — Latin source for Episode 10
+# WORKING TEXT, not a diplomatic or fully proofread edition.
+# Source copy: Bayerische Staatsbibliothek bsb10569877
+#   Viewer: https://www.digitale-sammlungen.de/en/view/bsb10569877
+#   OCR:    https://api.digitale-sammlungen.de/ocr/bsb10569877/{page}
+# Range: BSB 數位影像第 82 頁中至第 89 頁中（印刷頁碼 62–69），第八章「Erant in muris urbis Regiæ…」至「…vel domesticum lacessere.」
+# 校讀：長 s 改為 s；f/s 混淆先以拉丁文 Hunspell 字典自動校正，再人工改正明顯 OCR 誤讀；拼音人名照書影原樣保留。可能仍有少數未改的 OCR 錯字。
+
+[BSB p. 82]
+(...)
+Erant in muris urbis Regiæ septuaginta mili-
+tum millia, qui non sicut in Cocchinchina, Tum Cim,
+& alibi è plebe assumpti gratis militant; sed quibus
+in singulos menses stipendia, hoc est, pecunia & ori-
+za; pro equis etiam pabulum præbebatur: His præ-
+feti erant tria millia Eunuchorum, soli gubernatio-
+ne & rerum potiti. Vulgò ferebatur respondisse tum
+tempora veteri Chinensium vaticinio, quod de futura
+proditione Regiæ longè ante canebatur; olim tria
+millia sectorum canum in muris fore discursura:
+Hanc tamen urbem munitionibus Bellicis abundan-
+tem, atque in singulis propè murorum pinnis tormen.
+torum ordine disposito instructam, quorum metu
+prædones, maximè recenter fusorum, prout ipsi po-
+stea fassi sunt, vehementer tenebantur; nihilominus
+altero ab adventu hostium die semiviri illi ab ante-
+riori parte recludunt.
+Rex
+[BSB p. 83]
+apud Chinenses, Caput VIII.
+63
+Rex tum primùm bis se momento captum; semel
+à proditoribus Eunuchis; deinde à perduellibus agno-
+scens, conscenso equo, sexcentis duntaxat equitibus
+comitantibus, recta in frontem urbis, quâ hostis in-
+vehebatur incautus incidit. Erumpere tentantem
+per portam quæ Ecclesiæ Patrum Societatis proxima
+elt, ipsi illi, qui nobilem prædam in hos casses conje-
+cerant, prohibent. Præteriens itaque ædes Patrum
+declinat ad alteram. Verum hic displosis in fugiti
+vum tormentis, quæ ad portæ defensionem constite-
+rant, cogitur infelix Princeps, incallum præsidium
+aliud circumspiciens, reverti in Regiam ad exitium
+ultimum.
+Repulsus in Palatium, resq; desperatas intuens
+Reginam conjugem, ut laqueo vitam finiat, hortatur:
+Filios, quos tres genuerat, ut fuga, quacunque pos-
+sent, se eripiant, monet; filiam quæ unica erat &
+nubilis, ne superstes latronum contumeliæ patcat,
+ipse correpto ferro interfecturus; dum illa declinat.
+ictum, recisa fugientis dexterâ mutilat: Tum confi-
+lij planè impos iterùm Palatio pedes egreditur, recta
+ad montem, qui à tergo imminet; unde nuper belli-
+cas machinas noviter fusas coram inspexerat, con-
+tendit. Ibi vicissitudinis humanarum rerum egre-
+gium futurus deinceps argumentum, constitit: & a-
+repto pennicillo ( quo pro calamis utuntur ) in ore
+chlamydis Regiæ, hunc in sensum, cruore proprio,
+ut fertur de sinistrâ elicito, sequentia exscripsit ( scri-
+bebat autem quam elegantissimè ) Multam salutem
+futura Imperatori Lis nuncupato: Enixè rogo Vè bas
+ugò mìu, nè yám ugò chiu, hoc est nepopulo meo no-
+ceas, neue Magistratibus meis utaris: Voces Impera-
+toriæ magnanimitatis, & experientiæ testes; usu ac
+fortuna præsenti expressas. Absolutis characteribus
+excus-
+[BSB p. 84]
+De initio & progressu Missionis Soc: lesu
+64
+excussisque ocreis, ac dejecto regali pileo è trabe
+porticus ejusdem arcæ, fasciâ collo obvolutâ, se-
+ipsum suspendit.
+Hic exitus fuit Monarchæ toto orbe fortè maxi-
+mi: ingenij, indolisq; bonitate nemini secundi: Nul.
+lo stipante, desertus ab omnibus, ætatis anno trige.
+simo sexto per suorum impudentiam, suamque prius
+imprudentiam usque adeò indigna morte perijt. Unà
+cum illo nomen Imperij Tà minú hoc est magna clas
+vitatis, postquam stetisset annis ducentis sexaginta
+sex, totaq; Regia prosapia, quæ octuaginta ferè mil-
+lium censebatur, extincta sunt.
+Quamvis patriam religionem Rex nunquam di-
+miserat, de Christiana tamen optimè semper meri-
+tus fuit. Hanc ab Avo Pequini retentam, non fusti-
+nuit modò, sed ad maximum quoq; subditorum emo-
+lumentum laudavit semper, ac fovit; longè plura, ut
+videbatur, præstiturus; nisi violentia tam insperato-
+rum eventuum prævertisset..
+Res mira: Mortem Regiam, & genus mortis, Pe- (
+quini depictam in pervetusto libro; cum alijs, quæ
+circa hunc Principem subinde contigerunt, P. Ada. )
+mus Schall, dudum antequam evenirent, oculis se
+inspexisse refert. Ex eodem habemus per historias
+constare, primum olim hujus familiæ Imperatorem:
+Húm vei, ex Præside Tribunalis Mathematici Lải pê
+Sen dicto, rogasse: quot posteros esset habiturus in
+Imperio? atq; istum oraculo, nescio quo dictante,
+enunciasse, Veú cù cun: ad verbum: decem mil-
+lium filios ac nepotes. Et profectò postremi duo Re-
+ges fratres erant Tay Chàm Imperatoris filij: Ne-
+potes verò ejus qui dictus erat Pan lie, quod signifi
+cat, decem millia, Imperatoris, si quisquam prætereà,
+paci
+1
+[BSB p. 85]
+apud Chinenses, Caput VIII.
+65
+pacifici, & Imperio per quadraginta octo annos po-
+titi: cujus etiam ætate Pater Matthæus Riccius in
+Chinas pervenit..
+Sequenti, qui fuit tertius ab adventu, die, hostes
+urbem exercitu trecentorum millium ingressi sunt.
+Princeps perduellium recta ad Palatium iter inten-
+dit. Cùm nusquam Rex appareret, proposito præmio
+centum millium aureorum, invitavit, qui latitantem
+proderet. Nullo, quod acciderat, indicante; quia
+nullo conscio: casu tandem inventus est, miseran-
+dum fortunæ ludibrium, Rex funestæ trabi appensus.
+Neq; tamen etiam tum reverentiam & commisera-
+tionem impetravit. Primum post mensem circiter
+à Tartaris post exactos perduelles, rerum potitis;
+etsi non in sepulchro Regum; alio tamen loco, inter
+Regum filios, honorificâ sepultura donatus est, omni-
+bus Magistratibus ad illius tumulum nollent, vellent,
+plorare jussis: Tartaris supra Chinensium indolem
+officiosioribus, & conditionis humanæ, Regiją; no-
+minis observantioribus; quos tamen isti cæteroquin
+per innatam superbiam saltuosè despiciunt, brutis,
+canibusq; accensentes.
+Reliqua latronum turba in ædes privatorum de-
+sævijt, obvijs quibuscunq; ferro trucidatis; donec
+à pinnis murorum & urbis portis edicto Ducum pro-
+mulgatum est, à cædibus ut abstinerent. Credeba-
+tur ædes Patrum, quòd esset proxima portæ urbis,
+quam Xúr Chêi muen vocant, primam debacchan-
+tium furiam uno fluctu exceptura. Itaq; de anima
+magis tùm, quod ultimum superesse videbatur, quàm
+corporis salute solicitus P. Adamus, jussit famulos
+omnes una secum templum ingredi, & ibi fortem
+quæcunq; immineret præstolari. Singulis mortem
+in momenta opperientibus, salutare edictum Ducum
+cædem
+[BSB p. 86]
+66 De initio & progressu missionis Soc: Iesu
+cædem prohibentium, insonuit. Gratijs illicò Deo
+actis, ad excipiendos novos hospites portas pandunt.
+Horum ingressi non pauci omnia circumspiciunt, lu-
+strantque: à præda tamen abstinuerunt, nisi quòd
+levem tapetem, neq; hunc nisi obtentâ priùs licentia
+abstulerint. Alterâ die diploma, cujus Authorem
+diligenti inquisitione postea factâ, nusquam Patres
+deprehendere potuerunt, ideòq; cœlitùs omninò de-
+lapsum credere licuit, ante portam pependit, quo in-
+hibebantur milites Europæo Sacerdoti quidquam
+injuriæ inferre. Tenuit destinata mandatum, nullo
+ne quidem hospitij gratiâ, prout passim per ædes fa-
+ctitabatur, domum ingredi auso. In publico non ita
+tutò pergebatur. Qui honestiore amictu indutus
+prodibat, continuò ab assuetis latrocinio rapiebatur
+ad catastas, ubi per atrocissima tormenta fateri pe-
+cunias, quarum suspicionem suo cultu moverat, co-
+gebatur. Exinde tandem nullus mortalium, præter
+solos efferatos hospites, in plateis apparuerit.
+Quæ Regi, eadem familiæ Regiæ, Regiis; pro-
+libus suprema calamitas incubuit. Rege ab aula di-
+gresso Regina, conjunx legitima, consilium, quod Rex
+valefaciens dederat, secuta laqueo vitam abrupit.
+Gynæceum quaquaversus dilapsum, qua manus sce-
+lestissimorum prædonum effugære potuit, in paren-
+tum domos se recepit, quamvis inde posteà à Tarta-
+ris vi aut fraude rursus abstracta. Reginarum alte-
+ra post à Tartaris capta; quod abjectâ purpurâ vestem
+mutasset, & notas melioris fortunæ exuisset, Tarta-
+ro cuidam in servam cessit; sed ferre jugum ultra
+non valens, conditionem pristinam prodidit, ac de-
+inceps cum alijs superiorum Regum uxoribus affer-
+vata est, attributis Eunuchis, qui desolate deservi-
+rent.
+Filius
+[BSB p. 87]
+apud Chinenses, Caput VIII.
+67
+Filius natu major, qui decimum octavum ætatis
+agebat annum, dimisso regali amictu ne agnosceretur
+Tartaro cuidam semet locavit. Hujus barbariem
+cum ferre non posset, post paucos menses à barbara
+domo se subducens, ad Eunuchum sibi, ut rebatur, si-
+dum, divertit: agnus ad lupum. Diu celare hospi-
+tem non ausus spado; ut ad sororem pergat, quæ in
+materni avi domum confugærat, suasit: Ubi pejorem
+lupo tygridem in sua damna nactus est. Avus quip-
+pe, ut aspexit neptem cum nepote collachymantes
+in mutuos amplexus ruere, perfidus atrepto baculo
+juvenem, apud se quoque ignoto cuilibet parem, do-
+mo expulit. Ignarus consilij infelix, saltem ut viveret,
+seipsum prodere coactus est. Pretium ita equidem
+ingenuæ confessionis, vitam tulit, sed agendam in
+carcere. Neque hic felici esse licuit, si tamen aliqua
+ab ergastulo felicitas. Principatum adolescenti Re-
+gio nomine deferendum promittebant aliqui. At
+qui ex summo fastigio deciderat dedignatus inferio-
+ra, quidquit spondebatur minus imperio præfervida
+indolis adolescens contemnebat. Adhæc cythara &
+cantu tædium relevans audebat ipsos, quorum indul-
+gentiâ vivebat, Tartaros lacessere convicijs; atque
+ita sensim supremam manum conjuratæ adversùm se
+calamitatis provocare. Jam pluribus, quem præse-
+ferret innotuerat. Prodebant Regis filium nævi in
+corpore olim observati, detecti item ac descripti per
+illum in aula recessus cæteris incogniti. Digito
+Principem designabant paterni Duces, ac milites.
+solus, quamvis à dictatis exhibitisque lectionibus a-
+pertè convinceretur, pernegabat togatus quondam
+Magister. Nimiùm itaque palam agnitum timen-
+dumq; proptereà, ne conspirationum segetem faceret,
+tollendum è medio, quando insuper Tartaros rerum
+domi-
+[BSB p. 88]
+68 De initio & progressu Missionis Soc: lesu
+dominos odisset, judicarunt. Obtruncando qua-
+draginta quà militum, quà Magistratuum præfecti
+Proceresque eâdem de familia additi: ne saltem mo-
+reretur incomitatus, qui præter conditionem nascen-
+di aliquamdiu vivere erat compulsus sine satellitio.
+Fratrum major natu Nanquinum elapsus, non dispa-
+ri exitu à consanguineo eo loci Imperij nomen usur-
+pante, gladio peremptus occubuit: Exaggerante
+tyrannidem cognato sanguine, cui barbaries prope
+ipsa in minore fratre, si moderatior maluisset esse,
+pepercisset.
+Opinione meliùs cum Patribus actum est. Post
+triduum duo ex indigenis anteà Tribunalium & Ma-
+gistratuum ministri ( quorum pleriq; latronibus do-
+minorum quondam suorum latebras, pretio conducti
+recludebant ) domum ingressi, continuò secum
+P. Adamum ire jubent; fratrem latronum Principis
+imperare, quin invitare in suas ædes. Si ita est, in-
+quit Pater, ecce collum & manus: ubi vincula? novi
+etenim non istud invitandi, sed alligandi & trahendi
+tempus esse: Nil ultra molientibus tertius superve-
+nit, & Patrem cum honore evocatum asseverat, ac
+sequi è vestigio mandat. Sequitur præeuntem ille:
+cùm ad ostia Palatij ventum, plurimam similium
+apparitorum turbam, & latronum asseclas aspicit
+manibus plausum dantes, ac visos mutuò congratu-
+lari iteratis vocibus: Eja, DEI legis Pater adest.
+Facilè sibi persuasit Pater applausum hunc non nisi
+speratas divitias ac prædam aucupari: opperiri illos
+hominem divitem, & pretiosarum rerum possessorem.
+Præter harpyarum tamen spem cùm in atrium pri-
+mum, ubi è Magistratu plurimi tormentis subjace-
+bant, deductus esset: & hi tanquam extero compa-
+tientes mœrorem capite innuissent; atq; ita de so
+cie-
+[BSB p. 89]
+apud Chinenses, Caput VIII.
+69
+cietate proximè futura, ut ominabantur, condoluis-
+sent; Devs aliter cor Barbari immutasse visus est.
+Nihil præter officia, & affectum benevolentiæ, ac pro-
+tectionis promissam securitatem minimè tùm cogi-
+tata accepit. Imò comœdas mulierculas, quas au-
+diebat repellens, Patriq; obviam procurrens, manu
+prehensum introduxit, & Cha, ac vino propinato in-
+vitavit: quin imò mensam ponere, una discubituro
+jussit. Gratijs actis Pater successu lætus; nec tamen
+periculo immorari, uti neq; perditi hominis consue-
+tudini assuescere gestiens, rogat, ut si domum se di-
+mislurus esset, ante noctem dimitteret; alioquin
+cum reis, quorum misericordia tangeretur, pernocta-
+turum. Inspectabant hæc amaro animo, qui Patrem
+adduxerant, & genibus nixi officia præstita, præter
+expectationem, contemplabantur: cùmq; cernerent
+ij quoque, qui præ foribus prædam præstolabantur,
+liberum, & cum honore dimitti, frementes, digitosą;
+dentibus atterentes, insanam rabiem palam testaban-
+tur; nemine tamen, non invitato, ab eo die, vel in-
+gredi domum auso, vel domesticum lacessere.

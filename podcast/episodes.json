@@ -1,0 +1,370 @@
+{
+  "show": {
+    "working_title_zh": "湯若望親筆",
+    "working_title_en": "Through the Stars",
+    "description_file": "podcast/show-description.zh.txt",
+    "spotify_show_url": null,
+    "status": "Not launched. Show name, description and cover art are drafts awaiting Chin Mei Yu's review."
+  },
+  "medium_series_list": "https://medium.com/list/6be96a17917c",
+  "url_policy": "Only URLs found in the source project files are listed. null means no URL was found.",
+  "podcast_episodes": [
+    {
+      "id": "ep01",
+      "podcast_episode": 1,
+      "suggested_title_zh": "第一集譯樣：湯若望《歷史敘述》（1665）卷首",
+      "coverage_zh": "本集朗讀的，是一六六五年在維也納出版、輯自湯若望在華書信的《歷史敘述》。內容從十六世紀中葉沙勿略試圖進入中國，寫到十七世紀初龍華民向朝廷請願。",
+      "latin_source": "corpus/episodes/ep01/latin.txt",
+      "chinese_script": "corpus/episodes/ep01/script.zh.txt",
+      "notes": "corpus/episodes/ep01/notes.zh.md",
+      "audio": {
+        "file": null,
+        "note": "Audio (MP3) is intentionally not stored in this repository."
+      },
+      "spotify_url": null,
+      "spotify_note": "TBD — the Spotify show has not been launched yet (show name, description and cover are still drafts)."
+    },
+    {
+      "id": "ep02",
+      "podcast_episode": 2,
+      "suggested_title_zh": "改朝換代，與一部走了樣的曆書",
+      "coverage_zh": "本集朗讀的，是一六六五年在維也納出版、輯自湯若望在華書信的《歷史敘述》，從第一章的結尾讀到第二章結束。書中明寫的年份，有西元一千六百四十四年，也就是清人入關、明清易代的那一年；第二章又回頭講中國曆法的來歷，提到西元一二八一年元朝郭守敬的曆法。至於崇禎年間那次日食預報失準、徐光啟奉命修曆，書中沒有寫出年份；依一般史實，大約是一六二九年前後的事，修曆的工作一直進行到一六三〇年代前期。",
+      "latin_source": "corpus/episodes/ep02/latin.txt",
+      "chinese_script": "corpus/episodes/ep02/script.zh.txt",
+      "notes": "corpus/episodes/ep02/notes.zh.md",
+      "audio": {
+        "file": null,
+        "note": "Audio (MP3) is intentionally not stored in this repository."
+      },
+      "spotify_url": null,
+      "spotify_note": "TBD — the Spotify show has not been launched yet (show name, description and cover are still drafts)."
+    },
+    {
+      "id": "ep03",
+      "podcast_episode": 3,
+      "suggested_title_zh": "山裡來的老對手，與徐光啟之死",
+      "coverage_zh": "本集朗讀的，是一六六五年在維也納出版、輯自湯若望在華書信的《歷史敘述》，內容是第三章全章，以及第四章的開頭。這一段書中沒有寫出年份；依一般史實，徐光啟於一六三三年去世，之後由李天經接手主持修曆，所以本集大約是一六三〇年代前期的事。",
+      "latin_source": "corpus/episodes/ep03/latin.txt",
+      "chinese_script": "corpus/episodes/ep03/script.zh.txt",
+      "notes": "corpus/episodes/ep03/notes.zh.md",
+      "audio": {
+        "file": null,
+        "note": "Audio (MP3) is intentionally not stored in this repository."
+      },
+      "spotify_url": null,
+      "spotify_note": "TBD — the Spotify show has not been launched yet (show name, description and cover are still drafts)."
+    },
+    {
+      "id": "ep04",
+      "podcast_episode": 4,
+      "suggested_title_zh": "紫禁城裡的天文儀器，與一顆不祥的木星",
+      "coverage_zh": "本集朗讀的，是一六六五年在維也納出版、輯自湯若望在華書信的《歷史敘述》第四章的中段。書中寫到「當今皇帝在位的第九年」韃靼人再次入侵，也就是崇禎九年，西元一六三六年；羅雅谷神父的去世，書中沒有寫年份，一般史實記為一六三八年。所以這一集，大約是一六三〇年代中期到後期的事。",
+      "latin_source": "corpus/episodes/ep04/latin.txt",
+      "chinese_script": "corpus/episodes/ep04/script.zh.txt",
+      "notes": "corpus/episodes/ep04/notes.zh.md",
+      "audio": {
+        "file": null,
+        "note": "Audio (MP3) is intentionally not stored in this repository."
+      },
+      "spotify_url": null,
+      "spotify_note": "TBD — the Spotify show has not been launched yet (show name, description and cover are still drafts)."
+    },
+    {
+      "id": "ep05",
+      "podcast_episode": 5,
+      "suggested_title_zh": "一架大鍵琴，把信仰帶進皇宮",
+      "coverage_zh": "本集朗讀的，是一六六五年在維也納出版、輯自湯若望在華書信的《歷史敘述》，從第四章的結尾讀到第五章的前半。書中寫到「皇帝在位的第十三年」，在皇家寶庫裡找到利瑪竇當年進獻的大鍵琴，也就是崇禎十三年，西元一六四〇年。第四章結尾的那些風波，書中沒有寫年份，大約是一六三〇年代後期的事。",
+      "latin_source": "corpus/episodes/ep05/latin.txt",
+      "chinese_script": "corpus/episodes/ep05/script.zh.txt",
+      "notes": "corpus/episodes/ep05/notes.zh.md",
+      "audio": {
+        "file": null,
+        "note": "Audio (MP3) is intentionally not stored in this repository."
+      },
+      "spotify_url": null,
+      "spotify_note": "TBD — the Spotify show has not been launched yet (show name, description and cover are still drafts)."
+    },
+    {
+      "id": "ep06",
+      "podcast_episode": 6,
+      "suggested_title_zh": "後宮裡的女基督徒，與崇禎皇帝的結局",
+      "coverage_zh": "本集朗讀的，是一六六五年在維也納出版、輯自湯若望在華書信的《歷史敘述》第五章的後半。書中寫到「皇帝登基後的第十三年」，也就是一六四〇年；章末寫到崇禎皇帝自盡，書中沒有寫年份，一般史實記為一六四四年。其中宮女海倫被召回皇宮的那一段，則發生在清人入主北京以後。",
+      "latin_source": "corpus/episodes/ep06/latin.txt",
+      "chinese_script": "corpus/episodes/ep06/script.zh.txt",
+      "notes": "corpus/episodes/ep06/notes.zh.md",
+      "audio": {
+        "file": null,
+        "note": "Audio (MP3) is intentionally not stored in this repository."
+      },
+      "spotify_url": null,
+      "spotify_note": "TBD — the Spotify show has not been launched yet (show name, description and cover are still drafts)."
+    },
+    {
+      "id": "ep07",
+      "podcast_episode": 7,
+      "suggested_title_zh": "被偷偷移動的儀器：皇帝暗中觀看的比試",
+      "coverage_zh": "本集朗讀的，是一六六五年在維也納出版、輯自湯若望在華書信的《歷史敘述》第六章的前大半。這一章書中沒有寫出年份；依一般史實，崇禎皇帝下詔改用新法，是在一六四三年，也就是崇禎十六年；這一集所寫的比試和爭議，大約發生在一六三〇年代後期到一六四三年之間。",
+      "latin_source": "corpus/episodes/ep07/latin.txt",
+      "chinese_script": "corpus/episodes/ep07/script.zh.txt",
+      "notes": "corpus/episodes/ep07/notes.zh.md",
+      "audio": {
+        "file": null,
+        "note": "Audio (MP3) is intentionally not stored in this repository."
+      },
+      "spotify_url": null,
+      "spotify_note": "TBD — the Spotify show has not been launched yet (show name, description and cover are still drafts)."
+    },
+    {
+      "id": "ep08",
+      "podcast_episode": 8,
+      "suggested_title_zh": "湯若望鑄大砲",
+      "coverage_zh": "本集朗讀的，是一六六五年在維也納出版、輯自湯若望在華書信的《歷史敘述》，從第六章的結尾讀到第七章的前半。這一段書中沒有寫出年份；依一般史實，湯若望奉崇禎皇帝之命鑄造火砲，大約是一六四二到一六四三年的事；章末寫到強盜攻下城池，一般理解為一六四四年李自成攻入北京。",
+      "latin_source": "corpus/episodes/ep08/latin.txt",
+      "chinese_script": "corpus/episodes/ep08/script.zh.txt",
+      "notes": "corpus/episodes/ep08/notes.zh.md",
+      "audio": {
+        "file": null,
+        "note": "Audio (MP3) is intentionally not stored in this repository."
+      },
+      "spotify_url": null,
+      "spotify_note": "TBD — the Spotify show has not been launched yet (show name, description and cover are still drafts)."
+    },
+    {
+      "id": "ep09",
+      "podcast_episode": 9,
+      "suggested_title_zh": "搶功的老先生，與被打開的城門",
+      "coverage_zh": "本集朗讀的，是一六六五年在維也納出版、輯自湯若望在華書信的《歷史敘述》，從第七章的後段讀到第八章的前段。這一段書中沒有寫出西元年份，只寫到「當今皇帝在位的第十八年」這個期限，以及崇禎的哥哥在位第七年去世。依一般史實補充：湯若望鑄砲、曆局裡起爭議，大約是一六四二到一六四三年的事；崇禎的哥哥天啟皇帝，是在一六二七年去世的；叛軍攻進北京，是一六四四年，也就是崇禎十七年，所以書中說的「第十八年」，崇禎皇帝並沒有活到。",
+      "latin_source": "corpus/episodes/ep09/latin.txt",
+      "chinese_script": "corpus/episodes/ep09/script.zh.txt",
+      "notes": "corpus/episodes/ep09/notes.zh.md",
+      "audio": {
+        "file": null,
+        "note": "Audio (MP3) is intentionally not stored in this repository."
+      },
+      "spotify_url": null,
+      "spotify_note": "TBD — the Spotify show has not been launched yet (show name, description and cover are still drafts)."
+    },
+    {
+      "id": "ep10",
+      "podcast_episode": 10,
+      "suggested_title_zh": "崇禎自縊，與叛軍佔領下的北京",
+      "coverage_zh": "本集朗讀的，是一六六五年在維也納出版、輯自湯若望在華書信的《歷史敘述》第八章的後半。書中沒有寫出西元年份；依一般史實，這是一六四四年春天，叛軍攻進北京、崇禎皇帝自縊前後的事。書中有幾個數字和一般史實不同，例如崇禎的年紀、明朝的年數，這一集都照原文唸。",
+      "latin_source": "corpus/episodes/ep10/latin.txt",
+      "chinese_script": "corpus/episodes/ep10/script.zh.txt",
+      "notes": "corpus/episodes/ep10/notes.zh.md",
+      "audio": {
+        "file": null,
+        "note": "Audio (MP3) is intentionally not stored in this repository."
+      },
+      "spotify_url": null,
+      "spotify_note": "TBD — the Spotify show has not been launched yet (show name, description and cover are still drafts)."
+    },
+    {
+      "id": "ep11",
+      "podcast_episode": 11,
+      "suggested_title_zh": "邊關守將借兵，叛軍逃出北京",
+      "coverage_zh": "本集朗讀的，是一六六五年在維也納出版、輯自湯若望在華書信的《歷史敘述》，從第八章的結尾讀到第九章的前半。書中沒有寫出西元年份，只寫到叛賊佔據北京「整整三十天」；依一般史實，這是一六四四年春夏之間，李自成在山海關兵敗、清軍入關前後的事。",
+      "latin_source": "corpus/episodes/ep11/latin.txt",
+      "chinese_script": "corpus/episodes/ep11/script.zh.txt",
+      "notes": "corpus/episodes/ep11/notes.zh.md",
+      "audio": {
+        "file": null,
+        "note": "Audio (MP3) is intentionally not stored in this repository."
+      },
+      "spotify_url": null,
+      "spotify_note": "TBD — the Spotify show has not been launched yet (show name, description and cover are still drafts)."
+    },
+    {
+      "id": "ep12",
+      "podcast_episode": 12,
+      "suggested_title_zh": "火燒紫禁城，南堂奇蹟般保全",
+      "coverage_zh": "本集朗讀的，是一六六五年在維也納出版、輯自湯若望在華書信的《歷史敘述》第九章的後半。北京大火，書中沒有寫年份；依一般史實，是一六四四年夏初、叛軍撤出北京的時候。書中明寫的年份，是一千六百五十四年前後衛匡國神父的報告，以及本世紀第十七年和第五十年的教友人數，也就是一六一七年和一六五〇年。",
+      "latin_source": "corpus/episodes/ep12/latin.txt",
+      "chinese_script": "corpus/episodes/ep12/script.zh.txt",
+      "notes": "corpus/episodes/ep12/notes.zh.md",
+      "audio": {
+        "file": null,
+        "note": "Audio (MP3) is intentionally not stored in this repository."
+      },
+      "spotify_url": null,
+      "spotify_note": "TBD — the Spotify show has not been launched yet (show name, description and cover are still drafts)."
+    }
+  ],
+  "medium_articles": [
+    {
+      "id": "medium-01",
+      "title_zh": "西方傳教士怎麼走進紫禁城？從沙勿略到龍華民",
+      "file": "corpus/medium/medium-01.md",
+      "medium_url": "https://medium.com/p/8c823d81ffd4",
+      "medium_status": "published (per project notes dated 2026-11)"
+    },
+    {
+      "id": "medium-02",
+      "title_zh": "改朝換代與一部走了樣的曆書",
+      "file": "corpus/medium/medium-02.md",
+      "medium_url": "https://medium.com/p/63f0465e3ad6",
+      "medium_status": "published (project notes say the source text was captured from the published article on 2026-11-25); the copy in this repo is a later re-cut draft, not yet posted"
+    },
+    {
+      "id": "medium-03",
+      "title_zh": "山裡來的老對手，與徐光啟之死",
+      "file": "corpus/medium/medium-03.md",
+      "medium_url": "https://medium.com/p/9b2333cd84d6",
+      "medium_status": "draft only (source file marks it 草稿，請勿發佈); may not be publicly readable"
+    },
+    {
+      "id": "medium-04",
+      "title_zh": "紫禁城裡的天文儀器，與一顆不祥的木星",
+      "file": "corpus/medium/medium-04.md",
+      "medium_url": null,
+      "medium_status": "no URL recorded in source files (working draft)"
+    },
+    {
+      "id": "medium-05",
+      "title_zh": "一架大鍵琴，把信仰帶進後宮",
+      "file": "corpus/medium/medium-05.md",
+      "medium_url": null,
+      "medium_status": "no URL recorded in source files (working draft)"
+    },
+    {
+      "id": "medium-06",
+      "title_zh": "有人偷偷移動了儀器，皇帝卻在暗處觀看",
+      "file": "corpus/medium/medium-06.md",
+      "medium_url": null,
+      "medium_status": "no URL recorded in source files (working draft)"
+    },
+    {
+      "id": "medium-07",
+      "title_zh": "太監把鐵球塞進砲口，歐洲人的雷霆卻第一次在中國轟鳴",
+      "file": "corpus/medium/medium-07.md",
+      "medium_url": null,
+      "medium_status": "no URL recorded in source files (working draft)"
+    },
+    {
+      "id": "medium-08",
+      "title_zh": "太監把城門打開，皇帝在山上用自己的血寫下遺言後自縊",
+      "file": "corpus/medium/medium-08.md",
+      "medium_url": null,
+      "medium_status": "no URL recorded in source files (working draft)"
+    },
+    {
+      "id": "medium-09",
+      "title_zh": "叛賊一坐上龍椅就滑到地上，北京大火卻七次在神父門前自己熄滅",
+      "file": "corpus/medium/medium-09.md",
+      "medium_url": null,
+      "medium_status": "no URL recorded in source files (working draft)"
+    },
+    {
+      "id": "medium-10",
+      "title_zh": "一場日食之後，韃靼新朝下令：全國只准用歐洲人的曆法",
+      "file": "corpus/medium/medium-10.md",
+      "medium_url": null,
+      "medium_status": "no URL recorded in source files (working draft)"
+    },
+    {
+      "id": "medium-11",
+      "title_zh": "被控死罪、在烈日下曝曬，那道「不存在」的詔書終於被翻了出來",
+      "file": "corpus/medium/medium-11.md",
+      "medium_url": null,
+      "medium_status": "no URL recorded in source files (working draft)"
+    },
+    {
+      "id": "medium-12",
+      "title_zh": "三位仙女、一顆紅果、一隻喜鵲：韃靼皇室向湯若望講述的天降身世",
+      "file": "corpus/medium/medium-12.md",
+      "medium_url": null,
+      "medium_status": "no URL recorded in source files (working draft)"
+    },
+    {
+      "id": "medium-13",
+      "title_zh": "一份奏疏擋下攝政王的新城，皇太后從此稱湯若望為「父親」",
+      "file": "corpus/medium/medium-13.md",
+      "medium_url": null,
+      "medium_status": "no URL recorded in source files (working draft)"
+    },
+    {
+      "id": "medium-14",
+      "title_zh": "少年皇帝叫他「瑪法」：湯若望勸他別出城迎接喇嘛，別遠赴長城打獵",
+      "file": "corpus/medium/medium-14.md",
+      "medium_url": null,
+      "medium_status": "no URL recorded in source files (working draft)"
+    },
+    {
+      "id": "medium-15",
+      "title_zh": "兩年登門二十四次：少年皇帝在湯若望家喝紅酒、看大象奔跑",
+      "file": "corpus/medium/medium-15.md",
+      "medium_url": null,
+      "medium_status": "no URL recorded in source files (working draft)"
+    },
+    {
+      "id": "medium-16",
+      "title_zh": "「這位天主，到底是誰？」：湯若望為順治講十誡，皇帝跪在床邊聽耶穌受難",
+      "file": "corpus/medium/medium-16.md",
+      "medium_url": null,
+      "medium_status": "no URL recorded in source files (working draft)"
+    },
+    {
+      "id": "medium-17",
+      "title_zh": "皇帝脫下皮袍披在他身上：順治賜湯若望金幣、墓地、頌詞，還親手畫他的像",
+      "file": "corpus/medium/medium-17.md",
+      "medium_url": null,
+      "medium_status": "no URL recorded in source files (working draft)"
+    },
+    {
+      "id": "medium-18",
+      "title_zh": "北京第一座公開的聖堂：南堂的五座祭台、金字牌坊，和天亮前就來跪拜的教友",
+      "file": "corpus/medium/medium-18.md",
+      "medium_url": null,
+      "medium_status": "no URL recorded in source files (working draft)"
+    },
+    {
+      "id": "medium-19",
+      "title_zh": "「神父，神父！」：六歲受洗的王府孩子約翰，和他在南堂旁的短短一生",
+      "file": "corpus/medium/medium-19.md",
+      "medium_url": null,
+      "medium_status": "no URL recorded in source files (working draft)"
+    },
+    {
+      "id": "medium-20",
+      "title_zh": "伏爾加河邊聽來的教理、樑頭上的聖名、握在手裡的瓷片：湯若望記下的北京信仰小故事",
+      "file": "corpus/medium/medium-20.md",
+      "medium_url": null,
+      "medium_status": "no URL recorded in source files (working draft)"
+    },
+    {
+      "id": "medium-21",
+      "title_zh": "「這不是水星，是天秤座」：湯若望和回回天文官在觀象台上的最後一場較量",
+      "file": "corpus/medium/medium-21.md",
+      "medium_url": null,
+      "medium_status": "no URL recorded in source files (working draft)"
+    },
+    {
+      "id": "medium-22",
+      "title_zh": "「看哪，我走了」：順治皇帝的最後三個月、臨終遺命，和小皇帝登基的朝儀",
+      "file": "corpus/medium/medium-22.md",
+      "medium_url": null,
+      "medium_status": "no URL recorded in source files (working draft)"
+    },
+    {
+      "id": "medium-23",
+      "title_zh": "在「王」字上點一個紅點：湯若望筆下，中國人和韃靼人怎樣料理死者",
+      "file": "corpus/medium/medium-23.md",
+      "medium_url": null,
+      "medium_status": "no URL recorded in source files (working draft)"
+    },
+    {
+      "id": "medium-24",
+      "title_zh": "「我實在欠皇帝一份格外的哀悼」：順治皇帝的出殯、向新君宣誓效忠，和湯若望頭銜裡換掉的一個字",
+      "file": "corpus/medium/medium-24.md",
+      "medium_url": null,
+      "medium_status": "no URL recorded in source files (working draft)"
+    },
+    {
+      "id": "medium-25",
+      "title_zh": "「奉天承運，皇帝詔曰」：順治皇帝頒給湯若望和他遠在歐洲的父母、祖父母的五道誥命（全書最後一章）",
+      "file": "corpus/medium/medium-25.md",
+      "medium_url": null,
+      "medium_status": "no URL recorded in source files (working draft)"
+    }
+  ]
+}

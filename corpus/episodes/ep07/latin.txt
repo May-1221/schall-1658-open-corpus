@@ -1,0 +1,283 @@
+# Historica Narratio (Vienna, 1665) — Latin source for Episode 7
+# Source copy: Bayerische Staatsbibliothek bsb10569877
+#   Viewer: https://www.digitale-sammlungen.de/en/view/bsb10569877
+#   OCR:    https://api.digitale-sammlungen.de/ocr/bsb10569877/{page}
+# Range: BSB 數位影像第 59 頁至第 66 頁中（印刷頁碼 39–46）
+#
+# WORKING TEXT, not a diplomatic or fully proofread edition.
+# Method: BSB hOCR -> long s normalized; ligatures ae/oe expanded; q; -> que;
+#   running heads, signatures and most catchwords removed; line-end hyphens
+#   joined; OCR f/s and similar confusions corrected automatically against a
+#   Latin Hunspell dictionary; then the spots listed in notes.zh.md were
+#   checked against the IIIF page images and corrected by hand.
+#   Line breaks follow the printed page. Some OCR errors certainly remain;
+#   the Chinese translation was made while reading the OCR together with
+#   the page images where the OCR was unclear.
+# Original spellings kept (j for i, Chinenses, Regij, etc.).
+
+[BSB p. 59]
+CAPUT VI.
+Rex Methodum Astronomicam à Patribus
+traditam approbat.
+Respirare simul res Christiana cum Astronomicis
+laboribus illius gratiâ susceptis extra
+Palatium, ab aspirantibus intus Regij conclavis
+favoribus caepit. Erat inter primos Regij Palatij
+muros Tribunal Mathematicum, quod ex solis
+Evnuchis constabat, non aliâ de causâ institutum,
+nisi ut ad observanda caeli phaenomena, & Regi nuncianda
+praestò esset. Hi tametsi cum Patribus palam
+non concertarent; clanculum tamen, quantùm
+viribus poterant, aemulos eorum, indigenas, in omnibus
+adjuvabant ; & quoniam Rex ijs tanquam domesticis
+fidebat magis, hinc sequebatur certiùs, ut
+illi saepè falsa referrent, & ab Europaeorum consuetudine,
+& Astronomia animum Regis, paulatim amoverent.
+Non defuit molitionibus ansa. Idola
+quaedam restitui jusserat in Aulam Rex, in cujus atrio
+instrumenta nuper locata, adhuc stabant.Remotae
+ob id à sedibus machinae, non item ab usu; tamen
+ut usus consequens commendationem, quam anteà
+Patribus pepererant, non firmaret, sed aboleret imposterum.
+ità eas collocarunt, ut nullatenus arti,
+nec coelo responderent. Contigit Ecclipsim Lunae
+conspici, quam cum jufssu Regis deberent observare,
+id istis quoque instrumentis perperam locatis fecerunt,
+renunciaruntque Regi, ea quae observasient.
+depraehensa ab Europrorum calculo, quem Regi
+Patres priùs obtulerant, dimidia horá plus minus
+aberrasse. Suspicatus Rex praeteritas observationes,
+non à machinis, sed à motoribus, sua, ut so-
+
+[BSB p. 60]
+lent, magnificè venditantibus commendatas: at
+imposturam esse: nunc illorum absentia artem deficere,
+magis defecturam cum tempore. Nonnihil ers
+gò diffidens Europaeorum novitati edicto utcunque
+praefestinato praecepit à correctione Calendarij cessare,
+& antiquum, utpote certiùs, retinere: Lite
+inter utrumque pendente cui suffragium attribuendum
+fit necdum constare: commune utrique evenire,
+quod errent: neutrum pro altero albo calculo
+adhuc donandum: Vulgata interim prae incompertis,
+& Patria prae peregrinis excolenda videri. Edictum
+ad Tribunal Rituum defertur, sed non illicò
+promulgatur. Nam cùm hic Magistratus retrò actis
+annis saepissimè observationibus interfuisset, sciretque
+ad minus tantùm aberrare ea instrumenta non posse;
+fraudem suspicatus tantisper sustinuit, ne praeproperè
+in vulgus sparsa condemnatio, fortè compertâ
+veritate postliminiò revocanda, desideratae circumspectionis
+reum ageret senatum. Dies aliquot fluxerant,
+jamque appropinquabat proxima Syzygia,
+quae ex utriusque majorum siderum copula Eccliptica
+futura erat: quando deliquij Lunaris nuper perversè
+ad Europaeorum machinas expensi in urbem
+fama erupit. Continuò ijs, quorum intererat, patuit ex
+motis debito loco instrumentis culpam accidisse :
+Quare cum Doctore Ly Petro agunt ; ut dato libello
+supplici, Regem de errore admoneat. Sed ab homine
+per quàm tumido nihil impetratum, praeter metum.
+In omnem partem anxius, simul veritatis
+patrocinio, simul Regis essenså agebatur; suo capiti
+consultum cupiebat; nec non alienae famae: si perspicax
+ad omnia Imperator fraudem usu deprehenderet,
+actum de rerum suarum summâ, non imperitè
+putabat: si convincerent Regiam persuasionem
+
+[BSB p. 61]
+Patres Europaei, actum de Regia existimatione, Ita
+ad singula ancipiti sanioris consilij suppetebat nihil,
+Urget hominem Pater Adamus; solùm ut alieno
+nomini calamum nunc accomodet, rogat; Europaeorum
+patiatur esse supplicium, si fefellerint: non
+ut agat Patronum peregrinae scientiae postulari; sed
+internuntium: omnia Chinensium placita tonsti
+tura fortiùs, si iterato impulsu advenarum errores
+fuerint concussi: Interim Deo & bonae causae fideret,
+quae duo sincerè hoc in actu spectarentur. Trepidantem
+magis ipso quòd ad Regem destinaverat.
+folio non nisi optatissimus eventus statim insecutus
+composuit. Rex suspicionem deponere, jubere
+altero die Sacerdotes Europaeos subire Palatium;
+machinas aptare capiendis caeli spectaculis; artis
+suae experimentum repetere placatissimus jussit.
+Habitâ licentia sumo manè duobus duntaxat,
+stipatus discipulis adest P. Adamus: ingentem turbam
+Spadonum, tam è Tribunali Mathematico,
+quàm ex altero, quod Regijs operibus praeest, operientem
+invenit, Coelum erat nubilum, nulla ferè
+spes serenitatis, Unum tamen in votis ad DEUM,
+quò vel exigi hodie nubes, vel comperendinari Regiam
+licentiam detur, veritati Astronomicae, ac pri
+mum Christianae rei subnascentis, tam aperto commodo.
+Adfuit enim verò divina liberalitas. Advolat
+à Rege nuntius moram imperans ingressuris Palatium,
+dum ipse quiesceret. Expectatâ horâ ferè
+decimâ, apertis ostijs introducuntur, nube adhuc
+Solem tegente.Directurus interim absque Sole machinas
+promit acum magneticam Pater Adamus,
+quam secum cum libello instrumentorum usum declarante
+domo attulerat; quaeritque primùm, quamnam
+stellam in caelo pro principio observationis Re
+
+[BSB p. 62]
+gij Astronomi nuper adhibuerint cumque aliam
+pro alia erroneè usurpasse audiret, adverteretque instrumenta
+ultrà quatuor gradus à loco suo dimota,
+causam mediae horae nuper exorbitantis à verò manifestè
+demonstravit; objecitque crassam ignorantiam,
+propudiosam hominibus in officio adeò delicatorum
+sensuum, ut remotorum objectorum, Regi
+ministrantibus.
+Aderant duo Eunuchi, praesides aliorum Tribunalium,
+à Rege ad ea quae gerebantur propiùs inspicienda
+submissi, tùm quidem alto, cujus gratiâ
+adessent, silentio tecti. Ubi Sol affulsit, & se annulo
+Astronomico capiendum dedit, machina suo jam
+loco restituta est, factumque idem cum horologio
+Horizontali. Tùm demùm unus ex Eunuchis à Rege
+missis, altero ingeniosior, ipse cum armilla Solem
+coepit, eodemque momento ab ijs, quos apud
+Horizontale expectare praeceperat, horam quaesivit;
+quam ubi in quadrante & minuto ei, quam ipse
+instrumento observabat, respondere audit, ampliùs
+contra Mathematicos illos, quam Pater Adamus
+excandescens: Ecquid, inquit, frustra vobis stipendia
+dantur à Rege? vos alit sine fructu, & tolerat?
+nomen Mathematicorum circumfertis, artem mentimini.
+Mox libellum de usu instrumentorum postulat,
+imò praelegi coram jubet: non quòd ipse legere
+nesciret; sed quò aemulos confutaret acriùs;
+& palam faceret, calumnias fuisse, quas Regijs auribus
+ingessissent. Falli, qui dicerent: Extra Imperij
+fines nihil scientiae, nihil bonitatis inveniri; adesse,
+qui praelecta explicare nossent: non imposturas ab
+istis, sed genuinam doctrinam exhiberi. Demum
+Jongè aliter quàm anteà habitum Patrem Adamum,
+imò & potione, quam Cha vocant, provocatum, ad
+eftium
+
+[BSB p. 63]
+ostium usque atrij comitatus est. Non procul à loco
+certaminis audiebat, aspiciebatque omnia Imperator,
+non tamen ut videndum se praeberet : nec
+ignari praesentis Eunuchi, si quae fortè concitatiùs
+diceret P.Adamus, nutu oculorum, & manuum gestu
+innuebant, ut demissius loqueretur; quemadmo.
+dum etiam explicatiùs disserere monebant; ubi audiri
+intelligique minùs posse credebatur. Vocatos
+exinde Mathematicos Rex acriter reprehendit, exprobrans,
+quòd tanto tempore rem tam facilem
+non addidicissent, quam momento ferè temporis
+Europaeus perfecerat. Eosdem insecutâ die Ecclipsis
+Solaris non admisit, sed ipse cum uno atque altero
+aliorum Tribunalium Eunuchis deliquium observavit:
+Cùmque suis oculis inspexisset omnia ad amussim
+respondisse coelo, mox contrarium priori
+edixit: scilicet, ut regula nova quamprimùm praelo
+tradita toto Imperio divulgaretur. Hic enim verò
+aemuli tanquam fulmine iti, quid consilij caperent,
+quò se verterent? criminabantur alij, nihil se adhuc
+de Europaea Astronomia didicisse: nescire ar-tem
+ex ijsdem regulis Ephemerides construendi,
+quòd hanc non sincerè docuissent Patres: dissimulasse
+hos ea maximè, quae ad rem pertinerent: malitiosè
+suppressisse, quae primùm edocenda erant, ad
+indigenas coram Rege suo tam acerbe confundendos.
+Necessarium fuit ad haec jurgia retundenda
+eosdem ad prius docendi studium revocare, & petere
+à Rege, juberet adesse semper aliquem ex majoribus
+Magistratibus, qui tanquam testis omnia
+praelecta & gesta, fidelissimè referret; caveretque ut
+& indigenae non subtraherent se doctrinae novae, &
+exteris sua laus de novâ Methodo salva maneret:
+publicae autem rei calculi Astronomici desiderata
+
+[BSB p. 64]
+emendatio promoveretur. Ad libellum plenum calumnijs
+adversùs Europaeos oblatum nil commotus
+Rex, rejectâ Coleorum (qui est supremus Magistratus)
+sententiâ, quae aemulis favebat, revocavit edictum
+de addiscendâ nová Regula, minas graves intentans,
+si aliter facerent, aut iterùm calumnijs ac
+mendacijs rem agerent. Supererat adversarijs pro
+se substituere alium, qui profligatam toties causam
+unus erigeret.Regé nescio quid de stellis Australiba
+interrogasse ferunt (factum hoc occasione globi stelliferi,
+in quo appositae illae cernebantur, hactenus
+Sinis incognitae) arbitrati tum se ansam nactos veterem
+aemulum Europaeorum, nomine Có, nuper
+aliâ de causa pulsum revocandi, petierunt à Rege
+communi omnium Mathematicorum suffragio, ut
+Rex eum Astronomie saltem, cujus in Tribunali
+nulla hactenus pars erat, praeficiat, & in curia detineat.
+Nihil autem consecuti sunt, nisi, ut Rex praeciperet,
+si nondum abijsset ille, eum quàm citissimè
+expellerent; Vir rixosus, si quisquam alius, vafricie
+& literis satis superque instructus, omnia sus, deque
+vertens, non solum Patres, sed Tribunal Rituum
+nuper egregiè exagitaverat. Pulsus curia adhuc latrabat
+in omnes, quos tandem identidem provocando
+planè in se concitavit: Vix ad villam, sive oppidum,
+quod gubernandum acceperat, pervenit,
+quando de redditibus cum praecessore contendens,
+ob id à Tribunali Quaesturae ad Regem delatus, gratiam
+& officium, quod vix delibaverat, amisit: Reliqui
+complices sparsim in curia latitantes se mutuò,
+aliosque libellis famosis persecuti; demùm proditi,
+novo & severo Regis edicto, omnes in exilium
+pulsi sunt..
+Necdum desederant animi sententiâ nuper Regiâ
+
+
+[BSB p. 65]
+gia sideratorum. Mathematici, qui hucusque alijs
+pugnantibus contenti fuerant ministrare arma, ut
+viderunt se in numerum discipulorum è Magistris
+recidisse, & exigi quotidie abs se doctrinae pensum,
+quem olim caeteris ipsi distribuissent; pertinaciter,
+non minùs ac vecordes discipuli, accusare nunc insolentiam
+studiorum Astronomicorum, nunc artis
+difficultatem, quae ab insuetis vix posset percipi,
+nunc Patribus ipsius artis celandae dexteritatem
+invidiosè obijcere, multa calumniari, atque hoc unum
+moliri, ut, si impedire mandatum Regis non liceret,
+ejus executionem ad minus retardarent. Praeses
+quoque; Tribunalis vocatis ad se novis discipulis, ru
+sticè insultans novae scholae, monebat ne spem in
+exteris & ignotis hominibus frustra ponerent. Alij
+alias machinas commenti, Mahometanis pacto inito
+persuaserunt, ut hi suis similia esse, quae docebant
+Europaei, asseverarent; frustrà novam artem introduci,
+ubi Mahometanorum per regnum non infrequentium
+regula paucis mutatis omnia suppleret..
+Vanas praestigias oculatus ad omnia Rex discussit.
+Eosque qui methodum Mahometanam laudarent,
+nuntiarentque propè verum accedere, suomet Marce
+explorato artificio, confutavit, reprehenso Tribunali
+Rituum, quòd nonnihil mendacio suffragatum
+esset; atque; Eunuchis, qui falsum detulerant, duobus
+dignitate dejectis; tertio è supremis pro collabentibus
+intercedente, pariter ab eminentiore fastigio
+depulso.
+Mahometani interim in Patrum se familiaritatem
+insinuaverant, adeò, ut unus eorum senior Baptismum
+peteret, nempè ut ita jácerent rete ante
+oculos pennatorum. Hoc aditu patefacto, criminantur
+apud Regem Europzos Mahometanas mer-
+
+[BSB p. 66]
+ces vendere: pro suis opibus Regno obtrudere ea,
+quae ex aliorum libris hausissent: Dignaretur demandare,
+ut partis utriusque doctrina expendatur:
+corniculam illicò ad nativum carbonem, ab alieno
+ornatu, quem impune adsciverat, postliminiò redituram.
+
+Caruit effectu stratagema. Jussus est à Rege
+Praeses Tribunalis Mathematici, sincerè & occultè
+de toto hoc negotio inquirere. Hic à malevolis non
+praeventus, edictum Regium ad unguem executus,
+dato libello ad Regem detulit fraudes, & maligna
+consilia, ac Mahometanos ob turbatam Rempublicam
+literariam castigari enixè petijt, & obtinuit.

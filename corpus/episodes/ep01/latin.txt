@@ -1,0 +1,213 @@
+# Historica Narratio (1665, Vienna) — Latin source excerpt for Episode 1
+# Work: Historica Narratio, De Initio Et Progressu Missionis Societatis Jesu
+#       Apud Chinenses, Ac praesertim in Regia Pequinensi
+#       Ex Litteris R. P. Joannis Adami Schall ... Collecta
+# Imprint: Viennae Austriae, typis Matthaei Cosmerovij, M.DC.LXV. (1665)
+# Source copy: Bayerische Staatsbibliothek, call/digital ID bsb10569877
+#   Viewer: https://www.digitale-sammlungen.de/en/view/bsb10569877
+#   URN:    https://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb10569877-2
+#   IIIF:   https://api.digitale-sammlungen.de/iiif/presentation/v3/bsb10569877/manifest
+#
+# This file is a working transcription of the TITLE PAGE and the opening
+# of CAPUT I (BSB digital pp. 7, 21–24), prepared for a new Chinese
+# translation. It is not a diplomatic typographic facsimile.
+#
+# Transcription method:
+#   1. BSB OCR (hOCR) was downloaded from
+#      https://api.digitale-sammlungen.de/ocr/bsb10569877/{page}
+#   2. The text was then checked against the IIIF page images
+#      (v2, width 1200) of the same pages, and corrected by eye.
+#   3. Long s (ſ) is normalized to s. The abbreviation q; / qʒ is
+#      expanded to que; the superior us-mark (⁹) to us; ũ/ū to um
+#      or un as required by sense and the visible letters.
+#   4. Catchwords, running titles, and signature marks (A, A2) are
+#      omitted from the continuous text and noted below.
+#   5. A few original spellings are kept (j in "ejusdem", "Imperij";
+#      "Alij"; "Chinenses"; "appellavere").
+#
+# Pages before the narrative (not transcribed in full here):
+#   pp. 1–6  binder/library matter
+#   p. 7     title page (below)
+#   p. 8     BSB stamp
+#   pp. 9–14 dedicatory preface to Emperor Leopold I
+#   p. 15    Approbatio, Vienna, 1 September 1665 (quoted below for dating)
+#   pp. 16–18 chapter index (Cap. I–XXV)
+#   p. 20    engraved portrait of Schall (aetatis 77, "ab annis 50")
+#   p. 21    Caput I begins (folio 1)
+#
+# Handwritten marks on the title page ("Philippus Wilhelmus Comes Pal…")
+# are a later ownership inscription, not part of the printed title.
+# BSB OCR had wrongly folded some of that hand into the imprint line.
+
+========================================================================
+APPROBATIO (BSB p. 15) — cited only for the publication date
+========================================================================
+
+Ego Michaël Sicuten, Soc: JESV per Provinciam Austriae Praepositus
+Provincialis, facta mihi potestate ab Adm: R. P. Joanne Paulo Oliva,
+Praeposito Generali ejusdem Societatis, facultatem concedo; ut liber,
+qui intitulatur Historica Narratio de initio & progressu Missionis
+Societatis JESU apud Chinenses, &c. à certis dictae Societatis Patribus
+revisus, & approbatus typis mandetur. In cujus rei fidem, has litteras
+manu mea subscriptas, & officij sigillo munitas dedi. Viennae 1. Sept.
+1665.
+
+========================================================================
+TITLE PAGE (BSB p. 7)
+========================================================================
+
+HISTORICA
+NARRATIO,
+De
+INITIO ET PROGRESSU
+MISSIONIS
+SOCIETATIS JESU
+Apud Chinenses,
+Ac praesertim in Regia Pequinensi,
+Ex Litteris
+R. P. JOANNIS ADAMI SCHALL
+ex eadem Societate,
+Supremi ac Regij Mathematum Tribunalis
+ibidem Praesidis.
+Collecta
+Viennae Austriae Anno M. DC. LXV.
+Typis Matthaei Cosmerovij, Sacrae Caesareae Majestatis
+Aulae Typographi.
+
+========================================================================
+CAPUT I. (BSB pp. 21–24; printed fols. 1–4)
+Initia & progressus Christianae Societatis JESV ad Chinenses expeditionis.
+========================================================================
+
+Ultimus laborum, quos S. Franciscus Xaverius Christianae Religioni apud
+Gentes ab orbe nostro longissime dissitas proferendae gloriose impendit,
+vastissimi Chinensium Imperij reclusus aditus fuit. Legibus illi arctius
+quam muro suo & Oceano conclusi pertinacissime exterorum quorumvis
+consuetudinem ac mores fugiunt: Nisi legationis causa adveneris,
+indubitata nex, aut perpetuus carcer ingredi tentantem manet. Moribus
+autem peregrinis assuescere dedignantur, qui superbe plus caeteris
+mortalibus sapere se unos credunt. Nec carent melioris indolis
+existimatione, quam ambitiose tuentur, apud finitimos. Legem Divinam in
+Japonia suadenti Xaverio reponebatur identidem a Barbaris: iret & vicinis
+Chinensibus eam persuaderet; sine mora secuturos universim Japones, si
+isti quos a sapientia suspicerent, conspirarent. Itaque quos erudierat
+verbo, firmaturus exemplo Indiarum Apostolus; Indis ac Japonibus abunde
+in fide instructis, acceptis ab Europa etiam sociorum coloniis, & per ea
+regna deductis sacram expeditionem in Chinas suscepit. Delatus inter
+praesentissima pericula, quae vel ductorum metus, vel regni finium
+custodia faciebant, in Quamtum Provinciam maritimam, quam Cantoniam
+scriptores nostri appellavere, ibi prima calentissimorum suorum pro fide
+propaganda desideriorum vestigia impressit. Verum desperato undique
+obstructoque in regnum aditu divina illum providentia in vestibulo
+continuit, evocatumque inde ad superos voluit esse Apostolicae hujus
+expeditionis patronum e coelo magis, quam ducem a terra.
+
+Alii deinceps ejusdem cum Xaverio sicut Instituti, ita propositi eandem
+expeditionem avide complexi cum aliis super alia obstaculis continua
+prope serie mutuo succedentibus conflixerunt. Morabatur ediscendi
+Idiomatis singularitas, literarumque quarum fere quaelibet, sic propriis
+characteribus pingitur, uti peculiari voce figuratur, multitudo. Obstabat
+quamplurima, quia inter Idololatras, sectarum disparitas, quibus scissa
+in semetipsam in illo populo Impietas luctatur, publico saepius
+Magistratuum consilio atque armis compescenda. Sunt autem istae factiones
+religionum adeo noxiae rebus Chinensium, ut propter illas noxii aeque
+atque innoxii, ac primum exteri quo ignoti magis, hoc ipso suspecti
+amplius trahantur, alienarumque culparum occasione priores isti, quas
+minime meruerunt, dent poenas. Illud vero spem bonae frugis disseminando
+Evangelio absorbebat omnem, quod Magistratuum ratio, quantumvis plane
+multiplex frequentissime mutetur. Quo fit, ut neque apud populares, neque
+apud Primores Provinciarum, aut Civitatum Praesides radices possit agere
+peregrina Religio: Mutato siquidem Magistratu populi studia ad Successoris
+ingenium flecti necesse est, qui communi plerumque potentium genio,
+novitatum studiosi firmari res suas, & apud summum Principem commendari
+amplius posse credunt, si antecessorum placita, recentioribus inductis,
+aut renovatis pristinis aboleverint.
+
+Perrupit nihilominus Christiana virtus, & animarum zelus haec obstacula.
+Insinuati per Regnum complures de Societate JESV legem adversus exteros,
+qua ratione DEO adversabatur, laudabili audacia fregerunt, Idiomatis
+difficultates infatigabili studio superarunt, fluctus discordantis populi
+cauta per annos aliquot dexteritate declinarunt, donec etiam, ne motibus
+assiduis alternantium Magistratuum ipsi quoque nusquam fixi abriperentur,
+ipsam Reipublicae arcem, Imperatoris aulam, pro ara & anchora
+corripuerint.
+
+Primus omnium Matthaeus Riccius ad Aulam penetravit, illorum suasu, quos
+erudierat in fide, quin & eorum quorum gratia protegebatur; quo illos
+redderet securiores adversus Idololatras, istos minus suspectos faceret
+apud obtrectatores. Horarias machinas aliaque Europaeorum singularia
+Imperatori obtulit, obtinuitque eorum gratia ut placeret: Detentus fuit
+quoad vixit in Regia, & hoc solo nomine, quod in ea edicto regio
+versaretur, Socios ubique per Regnum intactos servavit. Successere
+Jacobus Pantoja & Sabatinus de Ursis, itidem ambo de Societate
+Sacerdotes. Hi quoque sedem in Regno meditantes cum alia deficerent,
+curiosa Matheseos studia Chinensibus repraesentando, alliciebant animos,
+occasione hac veritate Christiana sensim imbuendos. Astronomiae pretium
+apud has gentes supra fidem invaluit: nil non ad observationes motuum
+caelestium privati publicique agitur; optimi quique, rerumque maximarum
+cupidi aut huic studio vacant, aut ab illo pendent. Ephemeridum per id
+tempus ratio nonnihil a vero declinaverat: errores ex Indigenis nonnulli
+correcturi promittebant industriam: Patres etiam ab amicis ut in commune
+operam suam conferrent invitabantur. Nec a proposito alienum videbatur
+rem hoc pacto curare literariam, atque ita fini intento, stabilitati
+mansionis simul procurandae vacare. Praefocatus tamen ipso in partu
+conatus est; lege patria & aemulis, in advenas, eorumque sectatores qui
+Christiana sacra susceperant fulminantibus, eorum nonnulli regno pulsi,
+alii latere in abdito tantisper, dum serenitas reverteretur compulsi
+sunt.
+
+Decem prope annis abstinendum fuit a publico: quoadusque opportunitas
+occurreret sacram anchoram, hoc est favores Regios tuto repetendi. Hanc
+felici successu P. Nicolaus Longobardus occupavit, porrecto supplici
+libello, quo facultatem adeundi Curiam, in eaque commorandi rogabat ad
+exhibendam artem, quam prae se ferebat tormentorum aeneorum. Nihil
+equidem ad postulata responsi tunc accepit; hoc tamen solo praetextu,
+quod gratiam & edictum Regium praestolaretur, usus fuit sperata, tanquam
+obtenta licentia; simulque Adversariorum insidias, ipsamque persecutionis
+vim, quae nondum deferbuerat, magna ex parte discussit.
+
+[The excerpt stops here, before the next paragraph, which begins the
+civil wars and the year 1644. That material is left for a later episode.]
+
+========================================================================
+OCR / TRANSCRIPTION UNCERTAINTIES AND CORRECTIONS
+========================================================================
+
+Corrected against the page images (these were wrong or broken in BSB OCR):
+
+- The decorated initial V on fol. 1 was missed by OCR; the word is
+  "Ultimus", not "Ltimus".
+- Title-page imprint: OCR mixed in the later hand "Philippus Wilhelmus
+  Comes Pal…" and garble "One's Pat". The printed imprint ends at
+  "Aulae Typographi."
+- "Impietas" (fol. 2): OCR read "Impictas". The image shows Impietas.
+- "quoad vixit in Regia": OCR ran the words together as "vixitin".
+- "invitabantur": split across the line break invitaban- / tur; OCR
+  left "invitaban-" hanging and put "tur" on the next paragraph.
+- "DEO" (fol. 3): printed as a small-cap word, not "DE O".
+- "Matthaeus Riccius", "Jacobus Pantoja", "Sabatinus de Ursis",
+  "Nicolaus Longobardus": names checked on the image.
+- Approbatio: "Michaël Sicuten" (not a modern standardized spelling);
+  "Adm:" is the printed abbreviation for "Admodum".
+
+Readings that remain slightly uncertain, or were regularized:
+
+- "Quamtum" (fol. 2): the page has accented type that looks like
+  Quàmtùm / Quamtum. It is clearly the maritime province which "our
+  writers call Cantonia", i.e. Guangdong / Canton. I transcribe
+  Quamtum and do not invent a more classical spelling.
+- "prae se ferebat" (fol. 4): printed as the single typographic word
+  "praeseferebat". Sense is "the art of bronze cannon which he held
+  out / professed to have".
+- "colonijs" / "colonies" of socii: kept as "coloniis" (groups of
+  fellow Jesuits sent out and stationed).
+- "nex" (fol. 1) is the Classical noun nex, necis ("violent death"),
+  confirmed on the image; not an OCR slip for "nexu" or "nox".
+- Minor punctuation and hyphenation at line ends were regularized
+  without changing wording.
+
+What this excerpt does NOT include, so that later dating is not
+confused with what was translated: Caput I later names the year
+"anno sexcentesimo quadragesimo quarto supra millesimum" (1644)
+when narrating the suppression of rebels and the coming of the
+Tartars. That sentence is on BSB p. 25 and is outside this sample.

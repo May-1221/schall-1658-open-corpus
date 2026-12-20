@@ -1,0 +1,328 @@
+# Historica Narratio (Vienna, 1665) — Latin source for Episode 8
+# Source copy: Bayerische Staatsbibliothek bsb10569877
+#   Viewer: https://www.digitale-sammlungen.de/en/view/bsb10569877
+#   OCR:    https://api.digitale-sammlungen.de/ocr/bsb10569877/{page}
+# Range: BSB 數位影像第 66 頁中至第 74 頁（印刷頁碼 46–54）
+#
+# WORKING TEXT, not a diplomatic or fully proofread edition.
+# Method: BSB hOCR -> long s normalized; ligatures ae/oe expanded; q; -> que;
+#   running heads, signatures and most catchwords removed; line-end hyphens
+#   joined; OCR f/s and similar confusions corrected automatically against a
+#   Latin Hunspell dictionary; then the spots listed in notes.zh.md were
+#   checked against the IIIF page images and corrected by hand.
+#   Line breaks follow the printed page. Some OCR errors certainly remain;
+#   the Chinese translation was made while reading the OCR together with
+#   the page images where the OCR was unclear.
+# Original spellings kept (j for i, Chinenses, Regij, etc.).
+
+[BSB p. 66]
+Postremus aries, adversùs prosperè stantem novam
+Europzorum in Astronomia tradenda methodum,
+discipulos oppugnavit. Jam extrà teli jactum
+erant Magistri. Doctor Petrus ad novos honores
+ascenderat: Patrem Adamum singulari Elogio Rex
+ob impensos restituende Astronomiae labores donaverat:
+officia amborum asseclis opulentiora designabantur.
+Vociferantur itaque hostes Regio stipendio
+frustrà consumpto nihil aut parùm discipulos
+addiscere: Nunquam suffecturos officio suo, qui
+tempus incassum transmitterent: Malè eruditioni
+publicae postea praeficiendos, qui multos annos edocti
+pleraque etiamnum nescirent: Subljci oportere
+universos examini apud Tribunal Rituum ; ita enim
+assiduitati praemia, negligentiae poenas, publico
+commodo lucrum, existimationem literis, Regi
+plausum pro merito accessura. Scopus actionis fuit
+Judice muneribus, si per id tempus fieri posset, excecato,
+opprimere innocentiam, & jugulum praeceptorum
+petere per latus discipulorum. Nec abfuisset
+periculores; nisi sub idem tempus suscepto re
+
+[BSB p. 67]
+cens officio Praeses Tribunalis Rituum dedisset ali
+quid novitati suae; aequitatem initio praeseferens,
+Subjectos examini discipulos, uti erat, apposite
+respondisse refert; uno aut altero exceptis, qui
+quod se experimento subtraxissent, digni videbatur,
+qui submoverentur à communi coetu. Addidit sententiae
+clausulam: indignos videri Europaeorum zn
+mulos, qui imposterum audiantur: expedire, ut
+libelli eorum supplices non ultra limen Regiae transeant,
+seditionibus magis, quam publico emolumento
+natos.
+Ita firmatum hactenus Christianae religioni disseminandae,
+tùm in Regia, tùm extra muros aulae
+aditum Regio potissimùm favori & praesidio debuit
+Chinenfis missio. Prudentiae simul illud Imperatoriae
+fuit; quòd licet initio Doctor Paulus, & subinde
+etiam Doctor Petrus de observatione siderum, atque;,
+Ecclip sium per Europaeos rectiùs factâ admonerent;
+tametsi intelligeret Princeps eos vera nuntiare;
+nihilominùs nunquam voluit ad corum nutum decisionem
+adversùs domesticos praecipitare; plerumque
+ut observationibus porrò insisterent, quò
+cande exactior methodus evaderet, praecipere solitus:
+Postquam verò ex proprijs observationibus regulam
+illorum certissimam deprehendit, divulgari
+eam illicò publico emolumento constantissimè voluit,
+neque ullis aemulorum machinationibus, neqs
+ulla Tribunalis Rituum dissimulatione, neque aliorum
+persuasionibus à sententia dimoveri se paslus :
+Simul eodem consilio impulit adversam partem ad,
+amplexum doctrinae quae Regi arrisisiet. Mathemazici
+namque complures, ex necessitate captantes virtutem,
+animum applicuerunt, quâ Regem praeire
+cernebant; atque experimento veritatem edoce
+
+[BSB p. 68]
+ultrò rogantes, ac plenius per otium instructi, ita
+Patribus adhaeserunt, ut collatis signis in obstantes
+posteà dimicaverint. Pari felicitate superati, qui
+aliâ à literis vià calumniabantur. Nonnemo è Magistratu
+injuriae literatorum Principi Consutio illatae,
+quòd tabulam ejus, abraso nomine tanti viri,
+combussissent Europaei Patres, istos apud Regem
+criminatus, petijt domum illam, in qua exulta fuerat
+tabula, quamque eorum discipuli tunc inhabitabant,
+ut facinorosis, eripi. Contempsit insaniam hominis
+Rex, non pictarum imaginum, sed latae, si
+quae foret, in personam injuriae se ultorem esse professus.
+Alium quendam è remotissima Foquinensi
+provincia advolantem, ac libello oppugnantem Patres,
+juxta ac legem Dei, quam promulgabant;
+Magistratus, ad quem tales libellos acceptare, Regique
+praesentare pertinet, cognitá horum innocentiâ
+primùm repulit: utque vidit impostorem secundò ac
+tertiò redire, accepit quidem, sed libello libellum
+addidit; quo impudentiam hominis notabat, Regi
+praesentandum. Rex cognita ineptiâ, jussit hominem
+gradu suo privatum in patriam remitti; addens
+acrem reprehensionem, quòd stylum tali ma
+zeriâ adulteratum non puderet una secum publico
+omnium risui propinare. Doctori quoque; Petro do-.
+Arine quamvis mutuata pretium fecit. Non multò
+post Tartari jam tertiò irruptionem parantes; ut
+oppidum unde Petrus erat oriundus ingressi sunt,
+Regulo qui ducebat sic imperante, ab ejus domo
+vel spoliandâ, vel etiam adeundâ prohibiti sunt,
+quòd is Calendario reformando praeesset: factumque
+posteà ut omnibus circum conflagrantibus, ipsius
+amplae & pulcherrimae aedes, plenae divitijs, ab-incendio
+intactae servarentur: tantam sibi reveren-
+
+[BSB p. 69]
+ciam, vel ab hostibus, & ubivis terrarum impetrante
+Sapientia. Fuerit enimverò felix omen haec Tartaforum
+tunc doctrinae Astronomica veneratio, quam
+sibi videlicet, non multò post pleniùs deservituram
+observarent.
+CAPUT VII.
+Alijs pro Reipublica bono molitionibus praficitur
+à Rege P. Adamus Schall.
+JAM crebris irruptionibus Tartari Chinenfibus,
+ac praesertim Pequinensi provinciae infesti circum
+volabant, interdum propè muros ipsos Regiae
+imperterriti. Iturus obviam periculo Rex, ac
+suorum militum pudori, fortè refugientium cum
+hoste congredi consulere, statuit tormenta aenea
+quam maxima fundere, quibus hostes à Regia deterreret,
+& arceret longiùs: suos quin etiam plures
+servaret. Memor Doctoris Pauli, qui Europram
+Mathesim ab hisce quoque artibus commendaverat,
+misit ad P. Adamum supremum Tribunalis militiae
+Praesidem, Chia nuncupatum, deditque in mandatis,
+ut priùs de Machinis amicè confabularetur, & siquidem
+deprehendisset adesse peritiam, tùm edictum
+Regium promeret, quo destinata imperabat.
+Fecit omninò, ut habebat in mandatis Praeses: nihilque
+suspicanti P. Adamo, ab incauto, quod quaerebat
+intelligit: tùm edictum è sinu proferens tradit;
+una se proripiens faustae legationis reliqua apud
+Principem executurus. Reponebat festinanti
+Pater: haec se in libris tradita, non in castris ; lectione,
+non usu hausisse. Aliud omninò esse ingenium
+operi, aliud manum admovere: Experientia
+plurimùm in mechanicis profici. Verùm ille, in
+cassum
+
+[BSB p. 70]
+cassum haec, inquit: hoc solum ago, ut Regis apud
+te mandata exequar. Nec à sententia dimoveri so
+passus Rex, ubi libello supplici eandem provinciam
+deprecatus est Pater. Continuò aes, stannum, ferrum,
+& quicquid necessarium videbatur, subministrata:
+adducti mechanici, quotquot desiderati: locus
+amplissimus attributus ; ubi non longè à Palatio
+commodiùs Regi liceret suggerere, si quid opus vi
+deretur; Eunuchi quoque adesse, & adjuvare possent.
+Verùm universis ad nutum suppetentibus, postremă
+non tàm deerant,quam incommodabant. Veriti honores
+patrios in peregrinum hominem devolvendos,
+nihil non agebant quo ceptis remora, & fastidium
+desiderio Regio eveniret. Primùm causati tarditatem
+operum; difficultatem, & pericula in eorum usu;
+sumptuum molem: Deinde cuniculis fraudem promoventes,
+per submissos pueros millena ferè pondera
+de metallo susfurati sunt: Per eosdem uni de majoribus
+tormentis propediem perficiendo, priusquam
+hujus laevigationi suprema manus imponeretur, immifio
+per os machinae globo ferreo, pertinaciter scabro
+adhuc fundo inhaesuro, moras injecerunt. Verùm
+ab hac ipsa, quam postremò retuli petulantiâ,
+seu explodi invidia, seu intonare primùm in Chinis
+Europaeorum fulmina ad commendationem coeperunt.
+Immissus in focum machinae pulvis pyrius, ex
+tormenti ore in terram directo fragor, & male immis
+sus, nec arte aliâ facilè revocandus, magno impetu.
+globus erupit. Rex immani machine tonitru perculsus,
+illicò quid Patri Europro acciderit, inquirit.
+Re nuntiatâ, tormentum, ac pulveres inspicere ipse,
+mirari artem & operam, laudare vehementer ingenium
+voluit. Trivialia haec Europaeis, miracula dein-.
+ceps visa sunt Chinenfibus, fusoriae artis in hunc
+
+[BSB p. 71]
+diem ignaris. Admirationi erant conjunctio forma
+cum fundo, extractio ferri quod animans vocatur:
+machinae, quibus tam ad immittendam erex fusionis
+formam, quam ad extrahendum inde tormentum
+res agebatur.
+Suspexére simul sacros ritus & caeremonias,quarum
+in publica hac Christianae dexteritatis commen.
+datione oblivisci omninò non oportebat. Erant haud
+dubie Chinenses de more Spiritui ignis inter haec
+ignium miracula sacrificaturi. Praevenit superstitionem
+Pater, & antequam operi manum, & fundendae
+machinae laborem admoveret, imaginem Salvatoris
+und detulit, erectoque & ornato Altari impositam
+veneratus ipse est superpelliceo & stolâ indutus. Ad
+haec operarij flexis coram Domino genibus, adorare
+juli, & Divinam operi opem de coelo precari. Id
+ipsum Rex futurum suis praedixerat, vetueratque strenuè,
+ne impedirent: Non enim, inquiebat, isti Spiritus,
+quos adoramus, despiciunt; sed tenaciter unum
+DEVM colunt, ejusque praecepta custodiunt. Ceterùm
+qui fundendis machinis priùs inviderant, non
+minùs iniquo oculo explodendis, comprobandisque
+posteà adstiterunt. Viginti initio fufae sunt, quarum
+pleraeque quadraginta ferè librarum pondus evolverent:
+Quamvis initio desiderarit Rex, ut quae septuaginta
+vel octoginta pondo appendentes globos
+ederent, compararentur. Satis tamen fuit coepisse à
+tenuioribus: quamvis & istas admodum gravatè,
+submissis pro bobus, qui petebantur, mulis in jumenta,
+deportari extra urbem in campum quadraginta
+propè stadia excurrentem, per livorem amulorum
+contigerit. Capiendo experimento rursus praefecti
+abs Rege Eunuchi ac milites. Pars sincerior succes
+sus optimos,ut par erat, laudavit: Pars, quòd in toto
+
+[BSB p. 72]
+genere nihil haberet quod improbaret, vexationibus
+tamen, ac diminutionibus, confictisque proportionum
+sibi, ut mentiebantur, non respondentium observationibus,
+detrahere si quid possent conati sunt. Mitti
+solebant equites, qui excurrentes globos referrent,
+notatis spatijs ad amussim factae praeparationis, &
+onerati tormenti commensurandis. Alijs vera nuntiantibus,
+fuêre qui duos ex majoribus machinis globos
+in unum locum convolasse stadijs propè viginti
+à tormentis dissito afsseverarent. Fraudi larva detrata
+est; quando adstantibus patuit, duo illa aera grandiora
+confultò in diversas omnino partes directa,
+dimittere jactum eodem in termino nequivisse.
+Rex tormentorum pulchritudine & commoditate
+captus suggerentibus Eunuchis, credidit minora
+quoque, si in castris haberentur, non absimile praestare
+posse. Annuit igitur quingenta fundi, quae singula
+septuaginta librarum pondus non excederent;
+si periculum adesset, à singulis militibus singula in
+humeris deferenda & asportanda. Quasi verò Chinenses
+si (quemadmodum plerumque faciunt) in
+fugam effusi ruant, hoc se onere praegravari vellent:
+Evincunt nihilominus Eunuchi: verùm eâ intentione,
+quae deinde patuit, ut publicum consilium priva.
+tae singulorum rei famularetur. Petunt, impetrantque
+à Rege, & quidem impudenter P. Ademi nomine,
+quingenta millia aeris, & quadraginta millia stanni;
+cum fundendis illis machinulis sufficerent quinquaginta
+millia aeris, & quinque millia stanni. Accurrit
+ad Tribunal aedile Pater, & fraudem detegit, alieno
+nomine Regi ac Magistratibus malignè affusam.
+Verùm senatu nihil adversus Eunuchos audente, ipsi
+Imperatori immane furtum, quo innocens ipse perniciosè
+involvebatur demonstrat. Audaciam demi­
+
+[BSB p. 73]
+ratus Rex, reos causam dicere, poenamque pro meritis
+luere praecepit.
+Biennio his operibus insudatum est, jussis edicto,
+à Patre Europro artem ediscere Eunuchis; &
+mutuis operibus inspiciendis, ultro citroque vacatum:
+Donec peste per urbem grassante labores in.
+tercepti sunt; pluribus huic studio invigilantibus
+intempestivè sublatis. Ex triginta operarijs, qui
+fundendis minoribus machinis deserviebant, viginti
+quinque demortui: quos Eunuchus, collega P. Ademi
+in suscepto negotio, insecutus est. Ex domo Bonziorum,
+quae habitationi Patris fuerat assignata complures
+alij, atque ex his Bonzij quatuor perierunt,
+intactis omninò Europrorum singulis. Eunucho à
+familiaribus omnique humana ope deferto ex charitate,
+atque ampliùs ex religiosa virtute P. Adamus
+adstitit, humana simul, quacunque poterat, & caelesti
+ope adjuvans: Indignum nihilominus Regno Dei
+expertus fuit: Omnia potiùs simul crediturum se,
+quam sur sectae adversaturum professus cit: Arque
+ita moriens sepultura in angulum quendam abjectus
+diutissimè caruit; infelicior quod aeternae salutis
+spe exciderit.
+Nondum absolutis machinis, Rex etiam propugnaculi,
+more militari construendi, modum & formá
+petijt. Confecta est è ligno idea ea magnitudine,
+quae proposita, facilè partes omnes quarum operae
+pretium esset, exhiberet; quam posteà in severiori
+materia artifex imitaretur. Prototypo delectatus
+Imperator jussit eos Magistratus, qui militia summa
+cum potestate praeerant, Patrem ad certum locum
+extra muros, deliberandı causâ ubinam talia construi
+possent, convenire. Cùng eo ventum esset, omnes
+inspecto ligneo propugnaculo, & perspecta ratio­
+ne,
+
+[BSB p. 74]
+ne, quâ hujusmodi molibus urbs ipsa ac muri tutò, &
+facilè defendi possent, uno consensu decreverunt.
+ijs uti. Sed & hic nemo alius, praeterquam figulus
+figulo obstitit. Adducit non multò post Mathematicos
+quosdam Spado, ex ijs plerosque, quibus inspiciendorum
+aedificiorum cura demandata est: Interrogat;
+num incongruum aliquid in hac propugnaculi
+ferina appareat ? utque edicant, jubet. Imò verò, inquiunt,
+periculose plenum opus aleae agitur: Triangularis
+figura formam ignis aemulatur: Cùm stella
+Martis genuinam habet consensionem: Suspectam
+protinus esse oportet, & cavendum; ne expugnationi
+potiùs quàm defensioni urbis proludat. Creditum
+ex tripode vaticinium est; praesertim ab effaeminato:
+continuò itaque inutilem, quam suaderet Pater Europaeus,
+figuram propugnaculi, imò noxiam definit.
+Tùm conticescentibus qui aderant, aliud quadratae
+norme, quod secum attulerat, à quodam è supremo Coleorum
+Senatu, in museo excogitatum exemplar propugnaculi
+promit, & laudatum commendat. Stupidè
+garrienti quamvis nemo suffragaretur; nemo tamen
+contradixit; caeptumque illicò est opus ex triangulo
+quadratum: cui simile, muris proximè adequitans,
+cùm vidisset Pater, ad delegatos in hoc negotio conversus;
+si latro essem, inquit, hoc ipso ex loco urbem
+intra triduum expugnarem: ostendens quantum olim
+Reipublicae profuturum foret inconsultum prius
+eorum silentium. Nec vanus augur fuit. Latrones
+postea murum aggressi sunt hoc ipso ex loco quem
+digito Pater demonstrarat, & parietina tribus aditis
+perforatâ, nullâ vel sagitta, vel etiam lapide prohibiti,
+intra diem tertium urbe potiti sunt, ubi literatus
+ille Senator inconsultae suae loquacitatis, & juvenilis
+impetûs, à latronibus urbem populantibus, pelle &
+vitâ exutus poenas dedit.

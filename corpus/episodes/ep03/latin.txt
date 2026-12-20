@@ -1,0 +1,256 @@
+# Historica Narratio (Vienna, 1665) — Latin source for Episode 3
+# Source copy: Bayerische Staatsbibliothek bsb10569877
+#   Viewer: https://www.digitale-sammlungen.de/en/view/bsb10569877
+#   OCR:    https://api.digitale-sammlungen.de/ocr/bsb10569877/{page}
+# Range: BSB 數位影像第 31 頁下半至第 38 頁上半（印刷頁碼 11–18）
+#
+# WORKING TEXT, not a diplomatic or fully proofread edition.
+# Method: BSB hOCR -> long s normalized; ligatures ae/oe expanded; q; -> que;
+#   running heads, signatures and most catchwords removed; line-end hyphens
+#   joined; OCR f/s and similar confusions corrected automatically against a
+#   Latin Hunspell dictionary; then the spots listed in notes.zh.md were
+#   checked against the IIIF page images and corrected by hand.
+#   Line breaks follow the printed page. Some OCR errors certainly remain;
+#   the Chinese translation was made while reading the OCR together with
+#   the page images where the OCR was unclear.
+# Original spellings kept (j for i, Chinenses, Regij, etc.).
+
+[BSB p. 31]
+CAPUT III.
+Adversa quibus Astronomici Patrum labores
+Conflixerunt. Mors Doctoris Pauli.
+Suscepto operi primis annis impedimentum
+nullum fuit, dum intra privatos parietes ferveret:
+posteaquam vero in lucem prodire
+coepit, & confectis varij Generis instrumentis, Regij
+Mathematici ad caelum dimetiendum provocari;
+tum demum conspiratione facta nihil ab indigenis
+Astronomiam profitentibus intentatum mansit, ut
+coepta impedirentur: nihil non à Patribus, ut eluctarentur
+exhaustum molestiae.
+Primus in arenam prosilijt Senex, cognomine
+Guey, magni olim Viri & Astronomiae peritissimi, &
+ob id correctionem Calendarij tunc quoque affectan­
+
+[BSB p. 32]
+tis discipulus; hic ubi à montibus vicinis (in qui
+bus delitescens morabatur, ad famam ut ferebatur,
+eruditionis aucupandam) vocé renascentis Calendarij
+percepit, adrepsit in Curiam, statimque libello
+supplici Regi oblato vicem despecti Sinenfis Impe
+rij deplorans, Zelum pro Patriae existimatione
+copiosè monstravit: Ajebat perperam exteris Provinciam
+hanc emendandi Calendarij demandari;
+cùm ex indigenis aptiores non deessent: Illos &
+Imperatori & Imperio pudori esse: si alios nollent
+huic negotio praefici, se, quamvis decrepitum, illi
+expediendo sufficere. Majorem procellam ab hac
+critici senis intemperie veriti Patres, quem etiam
+asseclis stipatum adverterent, maturo consilio illum
+ipsum sibi adjungere statuunt, ac Doctori Paulo
+persuadent, ut suis illum Academicis adscribat,
+non ultra adversaturum, si particeps fieret eruditios
+uis, cujus fulgori invidebat. At providentior Paulus,
+Patrumque amantior, negabat concives suos indolem
+habere Europeam, quae cuique sua candide
+tribuat. Sub ovina pelle vulpem incedere, imò
+lupum grassari: Quidquid ingenij in commune collaturi
+essent Patres arrogaturum illum sibi; Cessurum
+illum equidem Patribus labores, sed honores
+involaturum.
+Nec abfuit vaticinio fides: libellum famosum à
+sene editum non multo post necesse habuerunt ut
+confutarent Patres, & Paulus ut Authoritate retunderet.
+Proscissus quin etiam iste à Blaterone
+calumnijs, quò validiùs inveteratam elideret impudentiam
+impetrato diplomate Regio evocavit ex
+omnibus orbis Sinici Regnis ac Provincijs, quotquot
+vel aliqua Astronomiae scientia pollerent, vel
+opem suam ad corrigendum Calendarium conferre
+
+[BSB p. 33]
+vellent: Inventique sunt complures qui ex remotis
+fimis Provincijs confestim advolarunt ; quos ne
+privato consilio & nullo experimento facto denuò
+dimitteret, ad futuras aliquot Eclipses provocavità
+Eo pacto ut illi calculum suum fideliter obsignatum,
+Patres quoque suum anticipato Regi traderent,
+ac tunc demum instante die, unâ omnes, in specula
+Mathematica Sinenfibus instrumentis instructi (ne
+qua suspicio fraudis adesset) communi observationi
+adessent: ita vel ab Astris discussa causa neminem
+conqueri, ut praeteritum; neminem, ut convictum
+jure stomachari qui possit futurum. Tenuit saepius
+cursum haec concertatio, seu quando Ecclipses, feur
+quando motus Planetarum inspicerentur; & adventicij
+illi à calculis suis plerumque delusi; cum ultra
+concertare suppuderet ad propria redierunt. Perstitit
+in arena Senecio; mansitque conditio mutua observantium;
+ut quotiescunque instaret Ecclipsis aliqua,
+vel alius Aspectus siderum; non tantùm Pa
+tres & Antagonista, sed etiam Regij Mathematici,
+qui classem suam in hoc Tribunali Mathematico tenent,
+quisque calculum suum obsignatum multis an
+te diebus Regi traderet: imò paucis diebus, ante
+quam quid esset observandum, idipfum depicto etia
+schemate praelo daretur: Quâ aemulatione factum,
+ut animi omnium ad diligens studium accenderentur,
+& quò quis melior, eò etiam vulgo ampliùs
+innotesceret.
+Moritur interim Doctor Paulus, sui desiderio apud
+Regem, aeque atque apud Patres relicto : Bis
+teruè, dum decumberet, miserat Rex, qui suo eum
+nomine inviseret, muneris loco esculentis quibusdam
+in singularis benevolentiae signa submissis. Erat
+vir hic integerrimus: favorem emere, aut vendere
+aus-
+
+[BSB p. 34]
+nusquam solitus: In omni Sinenfium disciplina eruditissimus;
+styli quoque elegantiâ eminens: Et quamvis
+ex Australi Provincia esset oriundus (qui ut plurimum
+sicuti ingenio antecellunt; ita etiam calliditate
+& superbia superant) mira sinceritate & demis
+fione omnes sibi devinciebat.
+Modestiae civilis illud documentum fuit. Contigit,
+ut Rex ipso praesente ex Coleis, ad quam ipse
+quoque supremam dignitatem recens erat evectus,
+quaereret, nescio quid, antiqui Juris; cumque hoc
+omnes ignorarent; maluit cum omnibus videri nescius,
+quam respondendo solus sapere: Vix ostium
+egressi, quaerunt ex illo reliqui, quid de proposito
+negotio sentiret: tùm ille quaestionem oblatam expeditissimè
+solvit: Conquerentibus postea illis, quod
+tacuisset, candidè respondit: Tacui; quia ad me
+interrogandum Rex non dum devenerat.
+Quoties ad templum ut sacrificio Missae interesset
+ventitabat (veniebat autem frequentissimè, eaque
+de causâ aedes aedibus Patrum, contiguas conduxerat,
+ostiolo etiam pervias,quo faciliùs devotioni suae
+satis faceret) Christiani parvulos ac plebejos, qui
+fortè propius ad altare adrepserant, tanti viri reverentiâ
+protinus repellebant: Verum haec officia sibi
+impendi vetabat ipse; atque instantibus, ut honorem
+hunc debitum non respueret, respondebat, s
+talibus stipatum confidentiùs coram Deo preces
+effundere.
+Habebat domi suae Oratorium exiguum quidem,
+sed decentissimè ornatum, ibique imaginem Crucifixi
+devotissimè depictam, coram quo mane quotidie
+prostratus, antequam ad negotia procederet dimidia
+ad minus horá Deo supplicabat.
+Supremo morbo aegrotanti Pater Adamus edsti
+
+[BSB p. 35]
+cit in ipsius aedibus commoratus pro solatio tam bene
+meriti & tanti viri. Hunc tametsi aetate longè
+juniorem, nempe quem triginta ferre annos anteiret,
+Patris tamen loco Paulus reverebatur; nec solùm
+ea, quae pro dispositione ad discessum è vita &
+de Sacramentorum susceptione suggerebat promptissimè
+exequebatur, sed eâdem promptitudine
+alia quoque expediebat, quae vel de dignioribus Academicis
+Regi commendandis, vel de componendis
+rebus domesticis proponebat. Demortui funus
+Christiano more curatum est: Quod deinde filius
+ac nepotes in Patriam avexerunt.
+Defuncto Doctore Paulo, dum alius hoc in munere
+substitueretur, ab observationibus Astrorum
+desitum est, & resumpta cura Ephemeridum seu Calendarij
+Chinensium restituendi: data opera reddendo
+Cyclo sexagenario Sinenfi, qui ex duodecim
+litteris horarijs cum alijs decem quasi proprijs notis
+componitur, ijs quae de naturali rerum ortu &
+interitu ad singulos menses pertinent pro nunc sibi
+relictis; Lunationum quantitates & respectus ad
+solem, ipsiusque solis ortus & occasus huic loco proprius
+de novo additus (quae postea ad omnes Sinenfis
+Imperij provincias extensa, solisque in signa Zodiaci
+ingressus pro ijsdem adjectus) relicto spatio,
+quod alioquin Electiones ad res naturales vel
+agendas vel vitandas explebant. Atque hoc modo
+Calendarium vulgi descriptum, cum altero, quod
+Calendarium Planetarum vocant, quo motus Planetarum
+ad dies singulos annotantur. Utrarumque
+Ephemeridum exemplar primùm Regi
+praesentant quotannis Chinenses, cùm primùm à
+Mathematicis Regijs elaboratum est. Et prius quidem
+quotannis quarto mense jam praelo eductums
+ad
+
+[BSB p. 36]
+åd omnes Provincias, recudendum in singulis, mit
+citur; decimo verò mense in ipsa Curia omnibus
+Magistratibus distribuitur; gravissimâ poenâ propositâ
+ijs, qui privatim alia Calendaria ediderint; ut.
+ita totum Imperium non nisi uniformi calculo, hocque à
+solis Mathematicis Regijs in ipsa Curia composito
+utatur. Posterioris exemplaria non nisi Tribunalibus,
+quae sunt in Curia pro rata distribuuntur. Ecclipses
+verò utriusque syderis sex ad minus mensibus
+antequam contingant Regi offeruntur, quo etiam
+tempus ad remotiora regna mittendi suppetat. Sed
+has quoniam Sinae prout in Curia spectandae erant
+nihil immutatas aliò amandabant, ideò ne in Provincijs,
+remotioribus error eveniret, ad singulas
+Provinciarum Metropoles calculatio propria deinceps
+expedienda fuit. Si qui alij aspectus aliorum
+syderum, aut quaevis phaenomena sese conspicienda
+offerant, haec ad Regem solum referuntur, & rarò
+alijs innotescunt. Hac ratione ea quae ex nova
+Planetarum Theoria concinnata erant Calendaria
+tunc designata sunt, & quamdiu intra privatos parietes
+à Patribus compilabantur aliquot consequentibus
+annis soli Regi oblata fuerunt: Postquam
+verò evaserant Juris publici, spatia illa quae relicta
+erant electionibus ad singulos dies, indigenae ipsi repleverunt;
+& quidem hae multò meliores pristinis
+quòd à certioribus syderum aspectibus, causisque
+naturalibus exactiùs combinatis desumerentur.
+
+
+[BSB p. 37]
+CAPUT IV.
+Alij motus adversus Calculi Astronomici
+Novitatem.
+Sublato è vivis Doctori Paulo sufficiendum se
+putabat is, de quo supra meminimus Senecio:
+At decreto Regio in Praesidem Astronomiae
+renunciatus est Doctor Ly Petrus, vir bonus equidem,
+sed percupidus pacis; quique ubi contentione
+aliquâ opus esset humeros subtrahebat clypeo; Vitricus,
+non parens operis, quod Doctor Paulus fuerat
+auspicatus: Nec promovere rem communem
+solicitus; sed more Chinenfibus usitato hac occasione
+sine suo dispendio connixus promoveri. Eum
+Patres Regi saaserant annitente Paulo,ab ijsdem
+permoto, sed omnes amicitiae & Christiani nominis
+larva delusi. Aemulos timidum hominis ingenium
+audaciores fecit. Prior Senex quasi dedignaretur
+cum impari competere, cujus aliquando se Magistru
+in hac arte fuisse jactabat, effecit; ut non solum studiosi
+aliquot, sed Viri etiam honorati complures à
+Petro discessionem facerent: quod mallent ipsum
+audire Magistrum, quam ab ejus Alumno discere.
+Majora exinde sibi pericula perque timide ominans
+Petrus cum hoste paciscitur, & dato ad Regem libello
+supplici instanter petit, Emulo dari locum
+& facultatem ad novam Mathematices Academiam
+aperiendam, ubi asseclas ille suos liberè institueret.
+Hinc lachrymae postea, & altercationes, quas armatus
+hostis, vanos timores suos serò nimis incusanti
+Petro, reposuit. Ipse Rex opinatus ex diffidentia
+artis Collegam Petro adscitum propè totus
+à Petro in adversam partem inclinavit. Praeterquam
+
+[BSB p. 38]
+enim quod multis sumptibus seni speculam Mathematicam
+quadraginta cubitos altam, ubi observaret,
+jusserit fabricari; victum quoque quotidianum,
+tam ipsi, quàm ejusdem Socijs liberaliter è publico
+provideri fecit; nec non subinde aliquid operis
+incepti humanissimè ab eo deposcere visus. Quos
+favores quia Rex non ultra Patribus, ut ante, sed sibi
+impenderet, intumuit senex, plus illos solito sensim
+ausus tanquam exteros despicere, donec Deo molimina
+Patrum adjuvante, patientiâ & labore superaretur.

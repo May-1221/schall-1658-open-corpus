@@ -1,0 +1,306 @@
+# Historica Narratio (Vienna, 1665) — Latin source for Episode 5
+# Source copy: Bayerische Staatsbibliothek bsb10569877
+#   Viewer: https://www.digitale-sammlungen.de/en/view/bsb10569877
+#   OCR:    https://api.digitale-sammlungen.de/ocr/bsb10569877/{page}
+# Range: BSB 數位影像第 44 頁上半至第 52 頁上半（印刷頁碼 24–32）
+#
+# WORKING TEXT, not a diplomatic or fully proofread edition.
+# Method: BSB hOCR -> long s normalized; ligatures ae/oe expanded; q; -> que;
+#   running heads, signatures and most catchwords removed; line-end hyphens
+#   joined; OCR f/s and similar confusions corrected automatically against a
+#   Latin Hunspell dictionary; then the spots listed in notes.zh.md were
+#   checked against the IIIF page images and corrected by hand.
+#   Line breaks follow the printed page. Some OCR errors certainly remain;
+#   the Chinese translation was made while reading the OCR together with
+#   the page images where the OCR was unclear.
+# Original spellings kept (j for i, Chinenses, Regij, etc.).
+
+[BSB p. 44]
+Discussit procellam non multò post succedens
+Ecclipsis Lunae, quam Rex ipse observaverat, inveneratque
+omnia ad amussim respondere novo Calculo;
+eâ itaque observatione laetus ultro promulgavit
+solum Europaeum Calculum respondisse caelo,
+caeteros omnes longissimè aberrasse: Regiae sententiae
+nemo adversari ausus praeter unum, qui defi
+cientibus in oppositum argumentis calumnias iutor
+fit, & alterum eundemque Tribunalis Rituum Prae
+fidem, qui omnium regulas in unam coalescere,concordiae
+discordantis Patronus volebat; conatus
+scilicet humano capiti cervicem jungere equinam
+satis superque in Patres excandescens, quod Patrio
+usui concordare nollent; In Regem quin etiam immoderatiùs
+invectus. Sed uterque temeritatis suae
+paenas dedit, hic officio dejectus; ille impudentiae
+verbo Regio notatus. Cumque hic proficere se nihil
+conviciando cerneret, aliud consilium inijt: Sciebat
+Regem praecepisse, ut Pater Adamus Mathematicos
+publicè doceret, & ad utendum nová regula
+praepararet: Quare fictenè, an verè se humilians,petijt
+à Rege ut sibi ac suis licentia daretur, eundem
+inter Mathematicos audiendi, contentos fore affirmans,
+si in Tribunali pro matheseos candidatis admitterentur:
+Negavit Rex, & tam ipsum quam So­
+
+[BSB p. 45]
+cies jussit facessere, neque ullum posthac ad specu.
+iam Mathematicam admitti. Indignatior ille, coepit
+coram Rege ex libello supplici scommata contra
+Patrem Adamum in legem Dei evomere, ita ut Rex
+solitò amplius exardescens, tam ipsum quam Socios
+è Curia Pequinensi ejecerit, & specula, quam
+pro Sene quondam obtinuerant, solo aquaverit; rem
+gratissimam spectantibus Patribus, Deoque gratias
+referentibus, quòd consilia aemulorum simul cum adversa
+Turri tandem elisa spectarent,
+Doctor alius gentilis, qui fratrem in Tribunali
+Rituum (cui Tribunal Mathematicum paret) non
+exiguae dignitatis virum habebat, ejusdem favore
+fultus in arenam descendit, seque Astronomiam
+(cujus aliquid à Patre Adamo didicerat) abunde
+callere impudentissimè professus est; ac proinde
+Patrem Adamum sibi cedere, & totum reformationis
+negotium comitti debere, audax postulavit;
+causam addens, quod Pater exterus impar esset tanto
+operi: nec deceret illi hanc palma porrigi, cui indigenae
+aequè pollerent; Miratus hominis impudentia
+Pater, rem ad Mathematicos retulit; certus non admissuros
+arrogantiam; quoniam ea, de quibus se
+jactabat, erant adscititia Europaeorum. Ut merebatur,
+evenit: tametsi enim libellos aliquot de hac arte
+componeret, seque ipsum Regi venditaret, nihil tamen
+effecit; Imò superbiae poenas morte praefestinatâ
+abreptus luit; Sphaerasque & instrumenta Mathematica,
+quae per Patrem Adamum fieri curaverat,
+famuli relata exiguo pretio authori reddidere.
+Mirabilius aliud ipsis Mathematicis accidit;
+Nam cùm viderent negotium Patrum jam prosperà
+procedere, conduxêre hominem literatulum, qui
+multa Patri Adamo crimina affingens, auderet de
+
+[BSB p. 46]
+ijs tanquam certissimis libello supplici Regem admonere,
+sed cum verosimilia quae deferebantur non
+essent, antequam quidquam causae Rex cognovisset,
+jussit accusatorem comprehendi, & homini compedes
+inljci: Qui cum inedia torqueretur, vocife
+rari coepit, se à Mathematicis ad serendas adversus
+innocentem calumnias conductum, & alienâ fraude
+captum fuisse; Fuit tamen continuò exilio multatas,
+& ipsi Mathematici vellent, nollent, contributione
+pecuniariâ facta, ut quam citissimè eijceretur
+cum Tribunali criminum convenerunt; Regiae voluntatis
+metu acti. Casus tamen hic improbi hominis
+non meticulosos, sed ferociores effecit com"plices:
+Ipsos enim jam non clanculum aemulos adjuvare,
+sed palam aliquid conari, exulcerati animi
+motus indices passim calumniae prodebant.
+Erat assessor in Tribunali Mathematico primarius
+cognomine Có, è cujus familia supra decem
+in eodem Tribunali Magistratum gerebant, omnes
+animo perversissimo. Hic vel zelo antiquandi Calendarij
+vix dum editi in lucem; vel pecuniae cupiditate
+ductus (quam à Patre Adamo apertè petebat)
+libellum supplicem Regi obtulit, in quo de
+perturbatione Tribunalis sui conquestus, quod scilicet
+ad nova distractis animis, ad ea quae officij propria
+erant no attenderent, rogabat Regem, ut vel instauratio
+Calendarij suspenderetur, vel saltem ut
+tantisper Pater Europaeus, perturbationis, sicut opéris,
+autor eijceretur: afferebat discipulos nondum
+eò perfectionis venisse, ut regulam novam tueri
+post istum, aut exercere possent; ita omnes illo ejecto
+tumultus sopiri posse. Similia multa oblatrantem
+repulit Rex, jussis Magistratibus, ad
+quos pertinet, de hominis temeritate judicium ferre,
+
+
+[BSB p. 47]
+re, hominemque castigare. Nondum Regis mandatum
+percrebuerat, quando Mahometanus eidem
+adscriptus Tribunali, advolans perdito ordiné facti
+indicat; Sedebat fortè ad mensam, scutella orizae ori
+appositâ, more Sinenfi, domesticis convescens:Opinatus
+nuntium, probantis datu consilium Regis ades
+se; ut audivit contrarium, confestim repositâ in
+mensam scutellâ, bolo, qui aliàs ab Oriza fuisset innoxius
+magis animo quam gutturi inhaerente praefocatus,
+& vix ad lectum deportatus expiravit: Invidiâ
+nemini magis fatali, praeterquam sibi. Alij quatuor
+è classe observatoria averso animo, saepiùs dum
+observarent, fraude usi, ut quoquomodo Antagoni
+stis prodesse possent, Patribus obesse; anticipando
+vel postponendo tempus, judices fallebant, magnå
+Patrum molestia, qui instrumenta observationum
+aliena recusabant, proprijsque manum adhibere
+indigenarum suspectum meritò habebant. Ijdem
+non multò post, caeteris ferè incolumibus quamvis
+in communi lue, tunc grassante, mortui omnium
+judicio fraudum poenas dederunt; destinata sua
+Deo per artes sibi notas prosequente.
+CAPUT V.
+Christiana Lex in Aula Regia insinuatur,
+prospero cum successu.
+Remiserat Doctor Paulus Patrum nomine,
+quod absolutâ Astronomia, reliquas Mathematicas
+artes Chinenfibus essent communicaturi.
+Praestiterunt sperata tandem pro viribus.
+Neque solùm instrumenta Astronomica, verum etiam
+optica, hydraulica & alia varij generis mecha-
+
+[BSB p. 48]
+nica diem ibi terrarum aspexêre; quin etiam Musi
+eam adjecerunt. Jam annus decimus tertius Regis
+agebatur, quando in Gazophylacio Regio repertum
+clavi-cymbalum, quod olim Pater Matthaeus
+Riccius Imperatoris avo detulerat, novae Europхоrum
+existimationi aditum fecit: Deportari Rex ilJud
+ad Patrem Adamum jussit, à quo non solùm vetus
+temperari, sed aliud quoque simile construi sibi
+instrumentum mandavit, Obsecutus avidè imperio
+optatissimo est Pater, & ne deesset expectationi,
+artem quoque usumque clavi-cymbali sibi notam
+Sinitè reddidit, adjecto è Psalmis modulamine, quò
+artem vox amenius illustraret. Meditabatur hac ofcasione
+legem DEI cum tripudio, siquidem alijs machinis
+nondum satis proficeret, ad Regem introducere.
+Non fefellit spes. Dum clavi-cymbalum fabricatur,
+vitam Christi Domini, quam in membrana
+depictam, & aureis literis descriptam, atque argenteo
+involucro in formam libri compactam Serenissimus
+quondam Dux Bavariz Maximilianus Missioni
+dono dederat, vertit Sinitè, & à tergo figurarum
+aureis quoque literis describi curavit: Addidit imaginem trium Regum Infantem J ESVM adorantium,
+atque è cera omninò ad vivum efformatam, suisque
+coloribus distinctam, ut vivere diceres; quam idem
+Serenissimus Dux Regi praesentandam submiserat..
+Hunc chorum tam illustrium personarum, cum musica
+ad palatium comitatus, fortuitò Evnuchum obvium
+habuit primarij intra palatium Tribunalis
+Praesidem: Qui quod musicae esset peritus, rebus istis
+perquam delectatus, omnia statim ad Regem vel invitis
+apparitoribus intulit, unà cum libello supplici,
+in quo earum rerum, maximè vitae Jct SV Christi
+ratio dabatur: Retinuit ea apud se Rex in conclavi
+praeter
+
+[BSB p. 49]
+praeter morem: Alia non semel inspecta mox Offi
+cialibus custodienda consignat: qui quando opus
+fuerit rursus depromant: Quin imò, cor Regis
+moderante Numine atque ad meliora sensim infletente,
+resedit ad librum apertum, ita abforptus
+animo; ut tertiò ad prandendum invitatus non adverterit:
+Ad haec advocata Regina, tabellam commonstrans
+digito, in puerum JESVM extento, hic
+inquit ipse Se yù boàm hoc est absque omnibus spiritibus,
+absque omni mensura major, cui Regina
+ipsa è vestigio flexis genibus caput ad terram usque
+Inclinavit. Rex postea tam librum, quam Regum
+Icones in Aula Regia altiori loco toti Palatio adoranda
+proposuit, jussis omnibus tam Reginis,
+quàm Gynaeceo & Evnuchis, confidenter accedere
+decem integros dies spectaculo indulsit.
+Non defuêre ex mulieribus nonnullae quae ca,
+que oculis spectabant altius in animum demitterent,
+atque ab Evnuchis, quorum jam multi Christiani
+erant, signatarum veritatem rerum edoctae, ac
+subinde sincera plenius fide instructae, quoniam palatium
+nec ipsae egredi, nec quisquam alius ingredi
+potest, ab ijsdem Evnuchis baptizatae Christo nomen
+dederunt. Praecipuae istarum fuêre Agatha,
+Helena, & Theodora, quae ex primo ordine (quarum
+non plures duodecim) Reginis quam proximo,
+interdiu alternatim Regi assistunt, eique libellos supplices
+altâ voce praelegunt: & quoniam literas edoctae
+sunt, dignitate non solùm intra palatium, sed extra
+quoque alias sui sexus omnes superant ; ideòque
+& ante Regem sedere cumque co latrunculis ludere,
+& confabulari illis liberè concessum: Quas, si
+Chinensem Europaeis aulis compares, Principum
+filiabus si non erigine, dignitate saltem aequiparare
+erit
+
+[BSB p. 50]
+erit necesse. Post has secundi ordinis Lucia, Secun
+da, aliaeque: ut sensim inferiorum ordinum propè
+quinquaginta, quae Christo nomen dedissent, censerentur.
+Eaedem insolito fervore melioris vitae, virtutumque
+cultu, caeterarum extimulabant aemu
+lationem. Una ex gentilibus cum Christiana fortuitò
+altercata, eam ad Reginam detulit accusans de
+Christiana lege quam sequebatur. Accusatricem
+Regina seriò reprehendens, legem illam non solùm
+optimam esse, sed simul alias omnes aberrare professa,
+pro Christiana litem diremit: Alia tenerioris
+aetatis, cum rixando alteri nondum Christianae,
+injuriosum verbum inflixisset, mox adeò paenitentia
+facti ducta est, ut ante ostium offense dorsum denudans
+egregiè in se flagello desaevierit: ob idque ad
+Reginam deducta, cùm se Christianam testaretur,
+& quod intra Palatium conclusa, culpam, quam ex
+offensa socia contraxerat, aliter nesciret diluere;
+veniae impetrandae gratia seipsam spontè his flagellis
+subjecisse diceret, Reginam tùm virtutis, tùm adeò
+insolentis supplicij consideratione attonitam reliquit.
+Eaedem quoniam nec tractare cum Patribus,
+sed nec colloqui possent, inter se convenerant, ut.
+saltem famulis corum domesticis stipendium & vestes;
+Patribus verò ea, quae ad Ecclesiae cultum erant
+necessaria, distributo in vices onere ipsae curarent,
+internuntijs Evnuchis pastorum ad oviculas, & vicissim,
+voces & animarum negotia deferentibus:
+Hi tamen postquam dictum in modum non parva
+pecunia corrogata fuisset, paulatim cupiditate obcaecati
+servatâ utrique parti animarum curâ, cui non
+invidebant, crumenae ipsi suae consuluerunt, aes pro
+pè universum quod pietas conflarat, susfurati.
+Numerus Puellarum, quae in Palatio vel Regi
+
+[BSB p. 51]
+vel Reginis (quarum tres sunt lege Regni, duae ta
+men dignitate minores, & flectere genua ante
+Principem Reginam solite) deserviunt, bis millium
+est; Electae omnes, & ut plurimùm certis diebus festivis,
+quales sunt natalis Regis, principium anni, &
+similes, ab Evnuchis, ac Proceribus Regi dono dantur.Evnuchi,
+quorum facilè decem millia numerantur,
+omnes è plebeiorum filijs constant. Quandoin
+Aulam adleguntur (quod plerumque interjectis aliquot
+annis evenit) priùs solicitè expensi, siquidem
+sine naevo, aut maculâ, nullo morbo obnoxij, inveniantur,
+admittuntur equidem; sed rursus strictiori
+examine in suas classes distributi, meliores juxta
+Regem ac Reginas retinentur ; reliqui per Tribunalia
+palatij, quae olim viginti quatuor erant numero,
+nunc tantùm quindecim distribuuntur.
+Ex his nonnulli praedictis puellis pro servis ad
+externarum rerum negotia tratanda assignantur.
+Illarum meliores praeter Evnuchos habent pedissequas;
+quae & ipsae cùm exire Palatio nequeant; fhe
+quid foris agendum est, Spadonum quoque operá perficiant
+oportet.Evnuchi omnes cum conditione sint.
+abjectissimi, si qui intra Palatium studijs applicantur,
+superbiae intolerabilis evadunt: qui verò ad infima
+officia abijciuntur, nulla ingenuitate praediti
+abjectos mores excolunt; nec mirum, si quae per
+eos fiunt, vel indolis conditione, vel consuetudinis
+vitio à recto devient. Omnem Pater Adamus applicuit
+industriam, ut ex tanta hominum foete aurum
+eliceret; aptissimum, videlicet, aliquem qui in
+haec abdita lucem Evangelicam tutò, ac sincerè deportaret.
+Incidit tandem in unum Vam agnomine,
+qui nutrici nuperi Regis inservierat. Is quoniam
+priùs gratiâ opibusque abundaverat,è quibus repen-
+
+[BSB p. 52]
+tè non multò ante culpâ aliena exciderat, id quod
+positus in sublimi frustrà venatus fuisset, reperit obvium
+in humili: didicerata fortuna desertus mores
+suos demissione animi ita componere, ut omnibus
+gratus omnium benevolentiam caperet : Praeterea
+cùm efsset sectae suae tenacissimus, multis priùs concertationibus
+convictus veritati manus dedit, ac probè
+instructus cum Baptifino Josephi nomen accepit,
+digniorque omnium fuit, cui soli provincia haec demandaretur,
+quae vicaria esset Apostolici muneris.

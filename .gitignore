@@ -1,0 +1,23 @@
+# Audio / large binaries (kept out of the repository on purpose)
+*.mp3
+*.wav
+*.m4a
+*.flac
+*.pdf
+*.jpg
+*.jpeg
+*.png
+
+# Pipeline output
+build/
+out/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp

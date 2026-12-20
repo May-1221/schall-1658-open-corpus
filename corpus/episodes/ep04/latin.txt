@@ -1,0 +1,233 @@
+# Historica Narratio (Vienna, 1665) — Latin source for Episode 4
+# Source copy: Bayerische Staatsbibliothek bsb10569877
+#   Viewer: https://www.digitale-sammlungen.de/en/view/bsb10569877
+#   OCR:    https://api.digitale-sammlungen.de/ocr/bsb10569877/{page}
+# Range: BSB 數位影像第 38 頁中至第 44 頁上半（印刷頁碼 18–24）
+#
+# WORKING TEXT, not a diplomatic or fully proofread edition.
+# Method: BSB hOCR -> long s normalized; ligatures ae/oe expanded; q; -> que;
+#   running heads, signatures and most catchwords removed; line-end hyphens
+#   joined; OCR f/s and similar confusions corrected automatically against a
+#   Latin Hunspell dictionary; then the spots listed in notes.zh.md were
+#   checked against the IIIF page images and corrected by hand.
+#   Line breaks follow the printed page. Some OCR errors certainly remain;
+#   the Chinese translation was made while reading the OCR together with
+#   the page images where the OCR was unclear.
+# Original spellings kept (j for i, Chinenses, Regij, etc.).
+
+[BSB p. 38]
+Per id tempus Pater Adamus globum stelliferum
+cum Planisphaerio ad horam noctu per stellas
+capiendam & Armillam Equatoriam cum Zodiacali
+mixtam (instrumentum multis observationibus
+aptissimum) confecerat, omnia non contemnendae
+magnitudinis ex aere affabrè fusa, & deaurata,
+una cum Scioterico horizontali, hactenus apud
+Sinas nunquam viso, in marmore candido quinque
+cubitali inciso, cujus stylus à Dracone (Sinenfium
+Imperatorum est insigne) deaurato venustissimè sustentabatur.
+Haec machina proximè de Regiâ licentiâ
+intra primos palatij muros constitit, Triplici
+muro palatium circumdatur: intra primi ambitum
+sunt nemora, lacus, hippodromi, imò & montes,
+ubi cervi, lepores & damulae vagantur; secundi
+à muris urbis nihil differunt magnitudine & forma,
+nisi quod artificio & elegantia superent: tertius Regis
+palatium ambit, & minij colore pictus totus rubet.
+Missis Rex ad Academiam duobus Evnuchis
+primarijs, omnia prius inspici & Abi describi
+jussit. Evnuchi, seu quia avarissimo hominum
+generi nemo quidquam muneris obtulerat; seu populi
+totius genio, infensi exteris, non ut inspectores,
+
+[BSB p. 39]
+sed ut hostes, universa contemnere, & quamvis nihil
+earum rerum intelligerent, pro viribus tamen
+extenuare singula ausi, ac tandem nihil boni ad Re
+gem referre. Rex tamen, ut erat perspicacis ingenij,
+id quod erat suspicatus, non obstante sinistra
+informatione, jussit machinam introferri, ac biduo
+post ipse locum accedens, ut vidit, mirificè delectatus,
+omnia ab Evnuchis cautè custodiri praecepit..
+Increvit Patribus animus, & oblatâ proximè Ecclipsi
+Solis, fidenter rogare Regem aggressi sunt; instrumenta
+illa, non ad extremum palatij murum, sed
+intra tertium & intimum locari pateretur, quò a
+quando liberet Regi, ipse posset opportune inspicere.
+
+Annuit postulato Rex, Patresque ipsos machinas
+introferre, & suis locis statuere voluit, vetuitás
+alium praeter authores, Patrem Adamum Schall,
+& Patrem Jacobum Rho intromitti; nec verò licebat
+usquam alteri eò, praeter mulieres & Evnuchos,
+qui Regi ac Reginae deserviunt, penetrare.
+Expedito qui demandatus fuerat labore, epulo
+de mensa Regia refecti, magnâ cum benevolentia
+dimissi sunt. Plurimum valuit adversus aemulos
+collocata ista ante oculos Regis pro veritate sanioris
+doctrinae, nativo etiam a silentio, quotidie loquens
+machina. Ad illam saepius explorati Astrorum
+cursus, Planetarum motus, Solis & Lunae deli
+quia, feliciùs Prognostica Patrum, quam Astrone
+miam Sinenfium confirmabant. Addebat vires Europzorum
+quoad Mathemata existimationi Pater..
+Adamus, submissis in palatium identidem Sciothe
+ricis manualibus, ex ebore elaboratis: subministrabat
+observationibus Astrorum tubos opticos:
+designationibus Arronomicis circinos, Sphaeras,
+
+[BSB p. 40]
+Aftrolabia, privatos Patrum labores, dum à com
+versione animarum vacabant: domi quoque navabat
+operam convincendis obtrectatoribus, resti
+tuendae ad Europzorum morem Astronomiae Chinice:
+Fastidiosum senem provocabat ad conferendas
+observationes, Praeside Mathematicorum Doctore
+Petro, alioque ex Tribunali Rituum viro primario,
+omnibus, quae agebantur, ut adesset rogato,
+& singulis actionum per Notarium in libellos & acta
+publica relatis. Nec tamen adhuc demonstratae
+saepius veritates prosternebant invidiam: Scrupulosè
+omnia expendentes muli, sicubi instrumenta
+in minutis secundis, tertijsvè fallerent, in errores
+invehi, victoriam adversus Patres canere, spargere
+in vulgus; toto cos caelo aberrare, audebant: nihil
+pensi habentes, quod ipsi sexagies centiesque remo.
+tius à scopo per suas observationes discederent: Livore
+plerumque foeditati suae consolationem, ac pa
+trocinium emendicante ex naevis caeterorum.
+Accidit ut Pater Adamus Jovem inter asellos
+transiturum, & motu retrogrado proximè eodem
+reversurum Regi denunciaret: Quae res cùm apud
+Sinas fit mali ominis, statim decrepitus ille exiliens
+dato Regi libello negavit futurum, ut praenunciabat
+Pater. Adest observandi tempus: mittit Rex
+Evnuchorum duos primarios, qui observationi assistant.
+Hi speculam Mathematicam ingressi primò
+objurgant adstantes, quod gauderent urbem Regiã
+vel palatium igne absumendum (hoc enim portendi
+illo Jovis per asellos motu sibi vulgò, unde
+unde nescitur, persuadent.)
+Tum observationi adstant, incedentemque per
+ominosa sydera Jovem spectant; sed malitia intellectum
+praevertente, dissimulato quod viderant, Re
+
+[BSB p. 41]
+gi persuadent; depellendos à specula Europros; solum
+operi Doctorem Petrum sufficere ; vel aptandis
+tamen instrumentis ineptissimum. Non placuit
+Petro sociorum depulsio, quorum studio & labore
+fulciebatur, noctemque eam plorando transigens
+accusavit deinceps pusilli nuper animi paenas, quas
+nunc incurreret, spe laudum & commendationis
+secuturae, nisi fulcra reponerentur, quibus nitebatur,
+frustrandus.
+Quo autem fato factum dicam, quod astrum
+omini fidem fecerit ? cum notum sciam superstitiosis
+casum omnem ominosum esse, & in satis censeri:
+Deumque permissis erroribus, quos amamus, errores
+nostros plectere, aut dextrè illis uti ad procurandum
+bonum majus. Sequenti die pulvis pyrius,
+vix duobus stadijs à specula asservatus, casu accen.
+sus aedes plurimas absumpsit, & supra quingenta
+cadavera paffiun disjecit (aselli quippe Sinitè à
+congerie cadaverum nomen sortiti sunt) simul Regi
+ac populo contra pervicax Evnuchorum silentium
+persuaserunt, veram fuisse eam Astrorum conjunCtionem,
+ad quam talis strages secuta fuisset.
+Moritur interim Pater Jacobus Rho, vir laude
+immortali dignus, animi verè excelsi, qui periculorum
+& molestiarum contemptor praeter alia pro re
+Christiana apud Chinenses praeclarè gesta, firmandae
+Societati in illo Regno per rerum Mathematicarum
+repraesentationes plurimum profuit. Hujus è
+postremis conatibus ille fuit, quo socios nuper à
+Specula Mathematica dejectos postliminiò reposuit.
+Irruperant iterum in Imperium Tartari Anno Regis
+Imperantis nono: Militiae Praefecti in Regiam vocati
+consulebant in commune: Sermo illatus de
+munitionibus ac dispositione Machinarum Belli-
+
+[BSB p. 42]
+carum, Europros homines in memoriam revocavit.
+Audiendi impetrantur à Rege & admittuntur ad
+pristinam consuetudinem. Saepiùs auditos placuit
+commendare Regi, officio, vel titulo Magistratus cujuspiam
+ornandos. Insuper Rex Calendarij Astronomici
+eorum curae quondam commissi memor, &
+expeditionem operis affectans, quam alij, ad quos
+omnino interim divertisset, multum differebant,
+longius ab se abesse ultrà noluit, jussitque domum
+aliquam cum agris (siquidem obire officia detrectarent)
+ubi commode degerent, assignari. Dilata
+tùm Regiae voluntatis executio tantisper fuit: seu
+quia qui spontè rebus suis cederet in gratiam hospitum
+non inveniebatur: Seu quia Magistratus aere,
+coque de more praepingui ad imperata exequenda
+erat movendus, quod non suppetebat. Tandem
+Doctor Petrus instructionem Calendarij quam septennio
+concinnaverat Pater Jacobus Rho Regi exhibens
+domum quam Şocij proximè in Curia sibi af
+signatam ad tempus acceperant, confirmari in po⚫sterum
+rogavit, obtinuitque: Cui pro necessarijs ad
+vitam victumque postea Senis Anagoniste, itidem
+demortui, pensiones cum auctario accesserunt..
+Sene itaque aemulo pariter vitâ functo junior,
+hostis successit, illo aetate ac viribus validior.Literatus
+is erat è gradu Prolytarum, studiorum amantis
+fimus: hic in Patrum familiaritatem jam olim irrepens,
+non solùm eorum libros Sinicos, sed omnes
+etiam Doctoris Pauli elucubrationes, quas dolo
+mutuatus fuerat, diligentissimè inspexerat, imò
+transcripserat. Ad haec ex filio quem in Patrum
+disciplină biennio ante tradiderat, hisce liberalibus
+artibus ingenuè instructo, pleraque didicerat. Itaque
+auditâ morte Senis, protinus in ejus locum Magitro
+
+
+[BSB p. 43]
+Aro vacuum substitui petijt & impetravit. Prior
+filius mali corvi malum ovum gratiam Instructoribus
+suis coepit reddere; quando domum, Patribus
+in alijs rebus fortè occupatis ingressus, quid quid
+invenit instrumentorum Mathematicorum, machinulam
+etiam rotarum horariam furto abstulit. Nec
+tamen diu laetatus praeda: proficiscentem enim latrones
+spoliarunt, & graviter ab his vulneratus,cùm
+diu decubuisset, tandem perijt; Pater verò cum tota
+caterva discipulorum Senis, Senisque filio qui
+partes ejus egregiè adjuvabat, in aciem descendens,
+primò bis in defectibus utriusque fideris, quibus
+praedicendis turpiter aberraverat, tùm aliquot vicibus
+in observatione aliarum stellarum superatus,
+atque adeò etiam à satellitio Magistratuum, qui aderant,
+derisus est, ut propè insaniret. Atque hoc
+deinde furore actus libellum supplicem Regi dedit,
+nihil nisi calumnias in Patres continentem.
+Accessit gravius incendium immisse flammae ab
+homine furente, Alius è classe literatorum non
+jam media conversionis animarum prosequendae; sed
+ipsam arcem finis intenti involavit. Criminabatur
+libello edito legem Christianam ut Reipublicae
+perniciosam, per quam sapientes Chinensium, viri
+magnâ virtute praediti, nominatim Càm Cù literatorum
+omnium Praeceptor; & ex antiquis primi &
+pientissimi Sinarum Reges Yaô & Xùn non solùm
+despicerentur, sed etiamnum in inferno positi poenas
+scelerum suorum luere assererentur. Hunc libellum
+aemulus ab Authore mutuatus non solum
+Regi obtulit, sed etiam Evnuchorum omnium praecipuo
+commodavit; suo Marce Satyram addens, quò
+magis Evnuchi animum incenderet; effecitque ut is
+illicò missse ad Patres famulo, libros corum qui de
+
+[BSB p. 44]
+lege tractabant, expeteret, illis omnino inscijs, qui
+negotij tractaretur. Libri sine mora traditi, in qui
+bus ille diligentissimè expensis, nihil censura dignum
+reperit; Authoris quoque mendacia post bre
+vi apologiá refutata, impudentiam hominis ampliùs
+redarguerunt. Rex libellos sibi, soceroque suo oblatos
+veritate compertâ contempsit: Nec valuerunt
+pro infami scriptore adscita insuper in commun
+suffragium contra innocentes Bonziorum odia.

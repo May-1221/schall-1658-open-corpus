@@ -1,0 +1,294 @@
+# Historica Narratio (Vienna, 1665) — Latin source for Episode 11
+# WORKING TEXT, not a diplomatic or fully proofread edition.
+# Source copy: Bayerische Staatsbibliothek bsb10569877
+#   Viewer: https://www.digitale-sammlungen.de/en/view/bsb10569877
+#   OCR:    https://api.digitale-sammlungen.de/ocr/bsb10569877/{page}
+# Range: BSB 數位影像第 89 頁中至第 99 頁上（印刷頁碼 69–77），第八章末「Major fuit…」至第九章「…seq; & equum abstulit.」。注意：BSB 第 93、94 頁是第 91、92 頁（印刷頁 71–72）的重複掃描，已略去。
+# 校讀：長 s 改為 s；f/s 混淆先以拉丁文 Hunspell 字典自動校正，再人工改正明顯 OCR 誤讀；拼音人名照書影原樣保留。可能仍有少數未改的 OCR 錯字。
+
+[BSB p. 89]
+(...)
+Major fuit, & dignissima per hos tumultus Chri-
+stianorum cura, qui alijs ædibus distinguebantur.
+Pequino abeunte missionis superiore relictus Deo ac
+fortunæ perstitit in arena P. Adamus Schall; pluri-
+busq; oblatis atroci calamitati subducendi sese occa-
+sionibus, prætulit boni pastoris officium, nunquam
+luculentiùs qualibet securitate, quam in luporum oc-
+cursu. Quantum licebat nunc hos, nunc illos fre-
+quentans nullibi non hospitantem calamitatem op-
+portunis consolationibus attemperabat: erectos piâ
+in Deum fiduciâ firmabat; spebus cælestium subli-
+diorum, nunquam defuturis, sincerè DEUM exoran-
+tibus, implebat.
+Pro-
+[BSB p. 90]
+70
+De initio & progressu Missionis Soc: Iesu
+Profecit assidua exhortatio, ac solicita Patris pro-
+videntia, ut aspirante cœlitus gratiâ, nemo per col-
+luviem illam hominum, tunc universa susque deque
+miscentium fit gravius passus: nulla imbecillioris
+quamvis, ut sexus, sic plerumque & mentis, ethni-
+cas mulieres imitata violentas sibi manus in ea de-
+speratione rerum intulerit: nulla dedecus quæsierit
+aut perpessa fit ullum.
+Erant in domo Christiani cujusdam satis ampla
+& commoda, quadraginta quatuor mulieres, atque
+ex ijs comptiores juvenculæ à tempestate sevientis
+juxtà, ac de more lascivientis immanitatis subductæ:
+Prò his solicitè DEUM precati boni omnes cœlitus
+defensas servavere. Quadam vice violenter in do-
+mum irrumpere destinaverant nonnulli: cùm sibi vi-
+si sunt videre binos juvenes præ foribus nodosis
+fustibus armatos, vim meditantibus minitari. Major
+humano, efficaciorque ad motum vultus, metum in-
+cussit audaciæ, & destinata repressit impudentiæ. Alia
+vice cùm Barbarorum aliquot ædes illas subiissent,
+mulieres omnes ad sacrarium Divæ Virginis, ubi
+Missæ alias celebrantur confugærant: cum illi cubi-
+cula omnia recludentes, & introspicientes, hoc unum
+quo delitescebant istæ non inspexerunt, sed ne aperuerunt quidem, demirantes plurimùm, quomodo in
+tam ampla domo nulla esset fæmina. Rursus alij
+hospitia sibi atque ædes quæsituri, alijs per eandem
+plateam jam insessis, occupare hanc decreverant; sed
+in fronte ædium, legerunt diploma, repentè ibi tunc,
+nescitur quâ manu, appensum, quo afferebatur do-
+mum hanc hospites jam habere sufficientes; proindè
+nemo temere ingredi præsumeret: Neque his abli-
+milia alibi contigere, quibus non exigua DEI circa
+suos providentia fuit commendata.
+CAPUT
+
+[BSB p. 91]
+apud Chinenses, Caput IX.
+71
+CAPUT IX.
+Latro Imperij invasor pellitur ab auxilia-
+toribus Tartaris. Pequinum spoliatur & incen-
+ditur.
+Nterregnum totos triginta dies tenuit, quibus
+latrones curiam insederunt, eamque cum urbe
+opulentissimâ deprædati sunt. Primi tùm vela ca-
+piendo novo vento explicuerunt Mathematici, arbi-
+trati, Cynosura sibi tùm hac in tempestate affulsisse.
+Ut primum tyrannus urbem ingressus est, Calenda-
+rium sequentis anni; quod jam ante id tempus de
+more, Regis nomine, ad Provincias pro exemplari
+missum fuerat; denuò, omisso tantum amissi Regis
+nomine, novo Principi offerunt; ut novo nomine in
+tabulas Astronomicas relato, novum Imperium, cum
+Astris cæli consulatum proximè inituris auspicare-
+tur. Postulabant præterea ut Regio throno in pote-
+statem redacto inaugurationi suæ in Imperatorem
+diem ab ipsi delectam acciperet. Annuit ille nomi-
+ni suo in tabulas referendo: sed inaugurationis diem
+uti differrent præcepit. Causam dilationis eam
+fuisse existimarunt nonnulli, quod ominosam sibi ty-
+rannus sedem Regiam putaret, in qua quoties sedis-
+set, semper gravedine & dolore capitis correptus, ab
+alieno, & nefariè invaso abs se solio in terram deflue-
+re, quasi meritus præcipitium, prodigiosè cogeretur.
+Ajunt humi quoque sedentem despicabili & ridendo
+aspectu circumstantium oculis simio propiorem
+quam homini visum esse. Credibile est voluisse
+ante suscepta Regni insignia pacare imperium, vici-
+nosque demortui Regis Duces, futuros ceteroquin
+zmulos debellare priùs: ne citius fortè dimitteret
+non-
+[BSB p. 92]
+72 De initio & progressu Missionis Soc: Iesu
+nondum stabilitam undique potestatem, quam arri-
+puisset. Itaque Orientem versus ad fines Imperij
+expeditionem suscipit, adversus fortissimos Duces
+ad Tartarorum irruptiones impediendas pro Regno
+excubantes; quos scilicet proditioni ac sceleri suo
+minimè suffragaturos non vanus augur credidit. Ra-
+ptis eò secum Regijs exercitibus, qui ad tyrannum
+deflexerant, additisque è socijs hactenus sui latroci-
+nij ducentis millibus, cæteris ad carnificinam in urbe
+exercendam subsistere jussis evolavit.
+Incurrit hic proditio scopulum, ad quem allisa
+naufragaret. Septuaginta leucis à Regia Urbe si-
+nitimam adversus Tartaros Vseû quay veteranus uti
+Dux, ita Regi suo fidissimus cum valido præsidio
+propugnabat. Simul ad illum obterendum Regni
+carnifex; ac fama orbitatis patriæ post amissum Re-
+gem, & expilatam Regiam pervenit. Nihil idcircò
+ille perterritus, aut non illaturus maculam fidei,
+quam Regi suo quondam juraverat; supremum hoc
+Reipublicæ labenti officium impendere statuit, atq;:
+opperiri armatus latronem. Clausum mænibus arte
+primùm expugnandum suscepit Latro. Parentem il-
+lius secum in castra delatum, ante muros statuit,
+comminatus supplicijs immanissimis hunc exercere,
+nisi filius traditione urbis fideq; sibi juratâ pro geni-
+tore deprecaretur, Vbi quæ gerebantur à muro vir
+fortissimus prospexit, & atroces minas Tyranni pro-
+piùs intellexit, invicta virtute, pronus illicò in ter-
+ram adoravit, deprecatus veniam à Patre, cujus ad
+mortem, Reipublicæ causa, non sua sponte futurus
+esset administer: plus se Regi ac Regno, quam pro-
+genitoribus debere: Vitam equidem beneficium es-
+se, quod unicum conferri nunc posset à latrone, sed )
+inhonoram illam æternum fore, si cum nefario hoste
+con-
+[BSB p. 95]
+apud Chinenses, Caput IX.
+73
+conspiraret. Constantiam filij nihil animo motus
+collaudavit Pater, & acerbissimis tormentis excru-
+ciatus interijt; ulturus in filio superstite suam &
+Imperij injuriam.
+Filius ex paterna cæde animatus ampliùs, unde
+exordiri vindictam, unde latroni & parricidæ oc-
+currere adversùm posset, circumspicit. Domesticis
+dissitus viribus, quòd prorsùs impares numerosum
+hostem desperarent frangere, externas advocat.
+Jam nuper Tartarorum Rex pacisci cum Chinensibus
+cœperat: & ab incursionibus solitis alternâ fortuna
+fessus absistere. Injecta per pacis conditiones men-
+tio latronum fuerat, & conventum à partibus, ut
+Tartari Chinensibus ad exigendos Imperio latrones
+commodarent militem: Chinenses Tartaris quæ præ-
+tendebant commercia per Regnum indulgerent; &
+terras leucarum ferè centum in longitudinem Tarta-
+rico quondam Imperio ademptas à Chinensibus
+nunc magna ex parte receptas armis, plane restitutas
+sceptro Tartarico vellent.
+Festinatis nuntijs Tartarus deploratæ viciniæ
+factus conscius, unâ fœderis subnati, ac promissorum
+memor, promittit rogatas suppetias, & multis milli-
+bus stipatus, socio jam Regno laboranti consulturus
+advolat. Primùm obsidio arctatæ urbis, occurrebat
+solvenda. Erat Tartarus universis adversi exercitus
+simul invadendis copijs longè inferior; proinde divi-
+dendum sibi hostem prudenter ratus; intacto, qui ad
+muros desidebat, peditatu, Equitatum potiori ex par-
+te ipse Eques invadit. Impetum hunc campestrem,
+latronum acies insidijs potiùs assueta: quam aperta
+Marti diu ferre non potuit: Primus fugæ initium
+Coryphæus scelerum, tyrannus dedit. Effusam exin-
+de fugam prosecutus incredibili cum strage Tarta-
+[BSB p. 96]
+74
+De initio & progressu Missionis Soc: Iesu
+rus eodem itinere ac propè tempore urbem Regiam
+cum fugientibus tenuit. Reliqui ad infringenda pe-
+ditatus, urbem obsidentis, molimina relicti, hunc
+ipsum Equite ac Duce destitutum, ut plurimùm Equi-
+tes ipsi, una involantes protriverunt, centum ferè
+millibus istorum duntaxat interemptis.
+Latro Regiam, quam non multò ante profanave-
+rat, ingressus: cùm & firmissimis muris circumda-
+tam, copiosoque præsidio munitam; tormentis quo-
+que, & armis ac commeâtu instructissimam haberet;
+ut obsidione quantumvis diuturnam, sustinere posset;
+causæ tamen suæ diffisus ( quippe malorum animus
+semper est pavidus ) cœptam fugam prosequi quam
+subsistere maluit: Itaque ipso, quo urbem ingressus
+die, moram non sustinens, iter versus Xensy Provin-
+ciam, unde priùs advenerat, arripuit; commilitoni-
+bus, antequam urbe digrederetur, præcipiens, ut
+Regiam cum totâ urbe incenderent. Verùm hi, vel
+quia tantæ urbi incendendæ essent impares, vel quòd
+viderent se passim ab incolis respirantibus cædi; mis-
+sis post tyrannum, qui suppetias postularent, cùm non
+sufficerent demandatæ expeditioni, continuerunt se
+tantisper dum socios acciperent. Ex copijs in
+subsidium à latrone submissis, mille aliquot non lon-
+gè à mænibus obviam facti Tartaris, ad unum om-
+nes concisi sunt.
+Justo intereà exercitu comparato Tartari post-
+quam palantes extra urbem dierum aliquot spatio
+hostes quâquâ versum dispersissent, in Pretoriam
+horum stationem, Xensy, Provinciam eodem fluctu,
+quo abrepti fugiebant illi, procurrentes inde cos ex-
+pulerunt; & fugientem Ducem exutumque milite
+longiùs ad internecionem usque sunt insecuti. Fama
+tulit tyranni sermonibus evulgata: Nunquam tyran-
+num
+[BSB p. 97]
+apud Chinenses, Caput IX.
+75
+rum in animum induxisse totam evertere Monarchiam:
+Pequinum tantummodò advenisse, ut Magistratus,
+tam literarios, quam militares, insolentiùs hacte-
+nus suâ potestate usos, pro merito plecteret; & hâc re
+demum perfecta jus Imperatori legitimo sartum te-
+tumque, quod miserè accisum ab ijs doleret, in in-
+tegrum restitueret, Sperari hoc equidem ab audaci
+potuit, non credi.
+Intereà Tartaris tyrannum Regno exigentibus
+antequàm de eo planè profligato, nuncius adesset, de-
+cem integros dies populatio Regiæ ac postea urbis
+omni præsidio destitutæ conflagratio tenuit. Exhauriri
+penitus thesaurum Regium atque in Xensy com-
+portarı ter mille Equites ab illo, dum discederet, jussi
+sunt. Mandatum cuilibet ut ignibus, quâ posset.
+urbi injectis, quingentos secum aureos thesauro es-
+ferret, ac loco constituto reducem ab insectatione
+Tartarorum, quam frangendam putaverat, primipi-
+lum præstolaretur. Compertum tamen est per eos
+dies, etiam ab iterato gazam involantibus, vix dum
+vigesimam quintam pecuniæ partem, quæ intra Pa-
+latium asservabatur, sublatam fuisse; intactâ omninò
+eâ, quæ in publicis ærarijs per urbem servabatur.
+Pretiose supellectilis direptæ ea copia fuit; ut ad
+terminos usque Provinciæ Pequinensis (decem die-
+rum iter est) totum spatium holoserico, & omnis
+generis pictæ vestis, ac multicoloris quem fugientes
+abjecerant, apparatu constratum fuerit. Incredibi-
+le: nisi qui oculis hæc & auribus propior accepit, an-
+notasset. Tam nobilem urbis opulentissimæ, quan-
+tùm licuit expilatæ, prædam Tartari postea rerum
+Domini exactis à Xensy loco natali, ac Regiâ tyran-
+no recens destinatâ perduellibus, sunt consecuti.
+Xensy Provincia ( Regnum potiùs amplissimum )
+una
+[BSB p. 98]
+76
+De initio & progressu Missionis Soc: lesu
+una ex maximis Sinensis Imperij, distat à Regia Pe-
+quinensi versus Africum leucis plus minus trecen-
+tis: Ipsa autem deinceps recta ad Favonium porri-
+gitur leucis adhuc trecentis: Lata à Septentrione in
+Austrum leucas ducentas viginti. Totius Provinciæ
+caput, Sígnaù fû dicitur; ubi triennium totum Pater
+Adamus commoratus fuit olim, antequam ad res
+Astronomicas Pequinum evocaretur, rem Christia-
+nam ibi post P. Nicolaum Trigautium, qui primus
+eò venerat, promovens. Subjectas habet urbes præ-
+ter oppida murata, & pagorum multitudinem, tri-
+ginta sex. Reliquæ Metropoles, quæ præterea se-
+ptem sunt, pariter excultæ, satis superq; prædonis
+ingluviem, si satis avaro esset quod habet, satiassent.
+Sed proclive fuit spolijs amplissimi regni assuetum
+regna insuper integra sitire. Post despoliationem
+faces incendiariæ Pequino impenderunt. Christiani
+& literati aliquot, qui secundæ Latronum fortunæ
+adhæserant, destinatarum flammarum conscij, &
+Tartarorum Imperium ponè secuturum exosi, im-
+pensè hortabantur Europæorum asseclas, ac primùm
+Patrem Adamum, ut dimissis omnibus egrederentur
+Trojam, cujus bustum jam à tergo sequeretur: Nihil
+defuturum pollicebantur inter amicos: loci muta-
+tionem fore, non animorum. Sequeretur oves Pastor
+quibus assueverat: non expectaret ignotas, imò in-
+domabiles: Translato Imperio ab urbe Pequinensi,
+religionem quoq; jussam exulare: Alibi utilius posse
+reflorescere, quod modo luctuosè hic exaruerit.
+Tergiversantem, & majoris turbæ, quæ desereretur,
+commiseratione retrahendum à fuga, viro insuper
+dignissimo è suis Vich cognominato, Tyranno ipsi
+Patris ac Consiliarij loco habito, anxie commen-
+dant. Enimverò persuasus iste, ac persuasurus e-
+quum
+[BSB p. 99]
+apud Chinenses, Caput IX.
+77
+quum & famulum mittit honoris specie abducturus
+vel invitum. Dum tenet altercatio invitantem inter
+& renitentem, ultrice Nemesi flagitiosos intùs mo-
+nente, famulus saluti suæ prospiciens, relicto Patre,
+seq; & equum abstulit.

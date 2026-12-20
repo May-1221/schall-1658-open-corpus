@@ -1,0 +1,290 @@
+# Historica Narratio (Vienna, 1665) — Latin source for Episode 9
+# WORKING TEXT, not a diplomatic or fully proofread edition.
+# Source copy: Bayerische Staatsbibliothek bsb10569877
+#   Viewer: https://www.digitale-sammlungen.de/en/view/bsb10569877
+#   OCR:    https://api.digitale-sammlungen.de/ocr/bsb10569877/{page}
+# Range: BSB 數位影像第 75 頁至第 82 頁中（印刷頁碼 55–62），第七章後段至第八章「…primi hostium salutarent.」
+# 校讀：長 s 改為 s；f/s 混淆與明顯 OCR 誤讀已對照書頁影像改正；拼音人名照書影原樣保留。
+
+[BSB p. 75]
+apud Chinenses, Caput VII.
+55
+Toto interim tempore quo machinica bellica tra-
+hebantur, Schola Astronomica, quoniam rarò adesse
+poterat P. Adamus, tanquam corpus sine anima, plu-
+rimum refrixit. Quò factum ut quidam ex ipsa Pa-
+trum Academia, nomine Vâm Peû Lai ætate grande-
+vus, & primis Patribus Pantojæ & Sabatino de Ur-
+sis, familiariter notus, qui ideò admissus fuerat, ut
+negotium pristinum urgeret, & reliquis discipulis
+ad discendum stimulos adderet, hanc occasionem
+captans, ipse sibi & nomen & meritum correctionis
+Ephemeridum usurpare sit ausus. Compositis libellis
+aliquot; quibus eruditionem suam ostentabat, cœpit
+Tribunali & Regi ipsi, libellos supplices offerre, quæq;
+circa correctionem agenda inculcare, Præside inte-
+rim Petro indormiente: adeò, ut re jam prope rur-
+sùm perturbatâ ad ipsos Regni Mathematicos de-
+nuò provocaretur. Hi tamen jurgiorum pertæsi, &
+quòd olim hujus ipsius Authoris contentiones ode-
+rant, ab eo alienissimi, rogarunt Tribunal Rituum;
+ut proposito quocunque Planetæ, vel Eclipsis calcu-
+lo experiri dignaretur, si ad sustentandum hoc mu-
+nus, quod expetebat, idoneus videretur. Subijcitur
+examini infelix, & invenitur minus habens, atque
+impudentiæ & ambitionis convictus desijt, unde non
+aspirabat, auram captare. Non tamen defuit mali-
+tiæ ingenium, quò impugnaret ulterius quos oderat.
+Excusat publico scripto suam pro Astronomiæ obse-
+quio curam, quam intereà suscepisset: Europæum Sa-
+cerdotem, dum ad machinas bellicas fundendas affi-
+det dimisisse visum steriles Astronomiæ campos, ada-
+malle autem rura pinguia artium metallicarum:
+Consultò illum extrahere curas Ephemeridum, ut
+honores diuturnos aucupetur: Nunquam finem pro-
+missorum fore: Indigenas longè efficaciùs promptuisq;
+suæ
+[BSB p. 76]
+56
+De initio & progressu Missionis Soc: Iesu.
+suæ patriæ semper prospecturos videri. Talia cum
+in vulgus spargeret, motus iteratis ab hoste stimulis
+Pater, promittit reformationis Astronomicæ provin-
+ciam se ambitioso homini cessurum, (videlicet Cer-
+bero offam) si eam ipsemet non prius absolverit, an-
+te decimum octavum Imperij Principis regnantis.
+Placavit hoc pacto importunum: Qui tamen neu-
+trum quod promittebatur incolumis vidit. Ante de-
+cimum octavum siquidem Imperij decessit: & deci-
+mo octavo, qui expectabatur anno, inter squalores
+carcerum à latronibus Regno potitis conjectus miser
+ille Astronomus ingemuit. Imò ab istis Regni in-
+vasoribus de pecunia solicitatus; & depositam apud
+Europæos Patres mentitus; ubi fraus comperta est,
+flagris egregiè subjectus est: Ac tùm biennio exacto
+translati Imperij, fractis squalore & cruciatuum mole
+viribus, triduò postquam Calendarium de Imperan-
+tis mandato evulgatum est, non supervixit: meritus
+æquissima fata invidorum; quorum genius est freme-
+re dentibus, & tabescere.
+Cæterùm quæ firmandæ restitutioni Ephemeri-
+dum spes à Magistratibus & Rege affulgebat hacte-
+nùs, repentè, hinc quoque optato fructu caruit. A-
+deunt Magistratum Indigenæ Astronomi projectis
+ante pedes Senatorum libris, quos eâdem ipsâ de re
+conscripserant: pollicitationibus item repetitis Eu-
+ropæam omninò methodum secuturos; si modo ipsa
+Chinensem sanguinem imbiberet: & communis fie-
+ret totius Imperij; non singularis audiret duntaxat,
+exterorum: aut denique, si tantisper sustineretur ali-
+quod tempus; donec maturaretur in Chinis aliena
+traditio; & ubi posteris, non jam ampliùs adeò re-
+centia, placere cœpissent.
+Verùm res Christianæ, qui scopus erat unicus,
+pro-
+[BSB p. 77]
+apud Chinenses Caput VII.
+57
+promovendæ, nil servituram dilationem hanc ratus
+Author, toties faventem à Regiâ ventum, per quem
+velificari tandem toto Imperio Europæus labor pos-
+set, invocabat. Jam suo, seu affectu, seu consilio
+Tribunalium, expedierat Rex tabulam deauratam
+elogio fidelitatis & meritorum P. Adami Schall in-
+cisam, cum altera, quâ legem Dei ab eodem Patre Eu-
+ropzo divulgata laudabat. Regium hoc munus postea
+Amacum, Lusitanorum Emporium, delatum, tantùm permo-
+vit omnium animos, ut ei passim obviam proceden-
+tes, publicam lætitiam explosis æneis tormentis, &
+omnis generis musico apparatu concinente, de-
+monstrarint. Eam posteà Templo Societatis illatam;
+tanquam Chinensium, Deum laudantium primitias,
+& tanquam oblationem novam in terris tanti Mo-
+narchæ, loco decenti collocârunt.
+Sed quod caput erat, quodq; promissis, atq; edi-
+ctis Rex toties animo conceperat, minimè præstitum
+est. Nihil gratiæ exoptatæ, nihil remunerationis
+quæsitæ; seu quæ Astronomiæ studium proferrent in
+lucem; seu quæ artem machinarum bellicarum com-
+pensarent, consecutum est: calumnijs Eunuchorum,
+uti aditus, ita exitus Regiarum aurium, ac volunta-
+tum pertinaciter intersepientibus. Sæpiùs quidem,
+supremo Colaorum Senatore attestante, auditus est
+plurima in commendationem Patris Europæi, & pro-
+fessionis Christianæ Rex eloqui; quin etiam aliquando
+Præsidem summi Tribunalis laudes, quibus Patrem
+evehebat, intercipientem; quòd homo exterus esset,
+cui non satis nosset an penitùs fidendum; illicò nihil
+præterea meritum inspectante & demirante aula,
+exui insignibus quem gerebat Magistratûs, & pro reo
+ab oculis in carcerem abduci imperavit. Attamen
+Patris optimi conatus portum nunquam tenuere.
+Et
+[BSB p. 78]
+58
+De initio & progressu Missionis Soc: Iesu
+Et fuerunt ex Mathematicis, qui deteriora omnino
+præsagirent; crederentq; benevolentiam Regis non
+fore immortalem Quibus intrepidè reponebat Pa-
+ter: Bonæ causæ, & intentioni recte non omnia sem-
+per esse adversatura: adamaturum alium, quod Rex
+iste fastidiverit: notum esse; timendos amplius esse
+Principes, qui plus aliquando amarunt: Nihil in au-
+lis, quantumcunq; secundis Principibus, ex omni
+parte esse beatum: certam rerum stabilitatem, &
+actionum fines gloriosos à conspiratione cœli & ter-
+ræ, DEI & Principis pendere. Dicta probavit even-
+tus in eo, qui successor Imperium occupavit.
+CAPUT
+VIII.
+Infami proditione Rex occumbit & Impe-
+rium evertitur.
+DUm stellarum ordo ad veros calculos in Chi-
+nis revocatur, Imperij ejusdem maximi fit
+convulsio & ruina. Jam olim apud Sinense
+vulgus sermonibus increbuerat: quòd quotiescunq;
+renovatur Calendarium, Rex qui tunc imperat vel
+excedat è vita, vel certè privetur Imperio. Quasi
+verò non constet à quatuor ferè millibus anno-
+rum, ex quo primus Yao regnavit, continua succes-
+sione ex pluribus familijs numeratos fuisse ducentos
+triginta quatuor Reges, usq; ad Chum Chium ex fa-
+milia Chium ultimum hoc tempore regnantem, &
+tamen intereà Calendarij reformationem ultra se-
+ptuagies susceptam esse. Quasi verò etiam difficilè
+non fuerit aliquos ex ijs qui tunc imperabant, eo
+ipso tempore vitâ defungi, nec proptereà correcti
+Calendarij causâ id accidisse: Quasi verò demùm
+plu-
+[BSB p. 79]
+apud Chinenses Caput VIII.
+59
+plurimi illud instaurantes diù postea non supervixe-
+rint. Primus omnium Yâo octuagesimo primo Im-
+perij sui anno Astronomiæ studia auspicatus, tempo-
+ra in formam Calendarij redegit; nec ideò interijt,
+sed supervixit novendecim annis; nempè usque ad
+centesimum sui Imperij. Is quoq; qui ultimò nunc
+Ephemerides restituit, idemq; primus Tartarorum
+Cueû, quem Cobitam vocant; vixit post hæc annis
+ferè quindecim superstes, & Imperium ad filium
+transmisit. Quia tamen hoc tempore omnia ferè
+Regna & Provinciæ scatebant novarum rerum cupi-
+dis, ac rebellibus, quos prædones vulgus nominabat,
+quòdq; ubivis novos Imperatores acclamari ferret
+fama, dum calculandis temporibus Rex totus incum-
+beret; segnitiem & inertiam interpretati, seu cau-
+sam pro causa prætendentes, perituri Imperij omen
+capiebant. Nec tantummodò privatim hic rumor
+serpebat, sed pro axiomate erumpebat in vulgus.
+Ne quid ergo piaculi emendationi Astronomicæ a-
+spergeretur, sive à vaticinio, sive ab eventu, conti-
+nuit illa se inter latebras; nec dissuadebant id ipsum
+rationes aliæ, seq; meliori tempori reservavit.
+Interea Rex, cui hactenus perturbationem Impe-
+rij malè celaverant aulici; aut fictos, qui seriò cir-
+cumvolabant, tumultus mentientes; aut elevantes
+quantamcunq; rerum molem, quæ jugulo impende-
+bat: Tandem fragore armorum quotidie in oculis &
+auribus perstrepente excitatus, ad mala avertenda,
+quamvis serò, totum tamen se convertit,
+In vicinia Pro-Rex, qui contra irruptiones Tar-
+tarorum præsidebat, auditâ fama tormentorum
+æneorum, petijt à Rege, ut eò mitteretur Mathema-
+ticus Europæus (ita P. Adamum nuncupabant) pu-
+blicæ rei ibi aliquid emolumenti præstiturus: Ve-
+rùm
+[BSB p. 80]
+60 De initio & progressu Missionis Soc: Iesu
+rùm homo imperitus, quòd machinas illas ex nihilo
+fieri putaret, nihil quod ageretur offerens; meritò
+à Patre desertus est. Excepit reducem amicissimus
+Regis, qui quod in Provincia Xansy, unde latronibus
+ad curiam iter patebat, titulo Regio præsideret, non
+jam de tormentis sollicitus, sed de rebellibus, qui
+propius adventare dicebantur, retundendis, socium
+expeditionis suæ Patrem expetebat. Consenserat po-
+stulato Imperator. Jamq; acquieturum perlibenter
+apud hominem fidissimum, subitò alius suprema Co-
+lai dignitate authoratus, & exercituum Præses à
+Rege impetrat: evocatum festinanter; quasi jam
+proximus arderet Ucalegon, cui restinguendo Euro-
+pæus Sacerdos sufficeret. Repugnantem privatis ex
+obstaculis, publicæq; rei ab uno gerendæ expecta-
+tione desperatâ, rapuit nihilominus: At explorato
+rerum statu Pater, cùm hominem mollibus assuetum
+ex urbe in aciem, ad pugnam in hostes educere non
+posset; quod unum rebus benè gerendis ferè super-
+erat, re nullâ perfectâ mali nuntij bajulus ad Cu-
+riam redijt. Ibi rebus jam collabentibus saltem ad
+urbis Regiæ defensionem, ut animum tandem appli-
+cet, Regem monet: Addit modum & regulas forti-
+ficationum, à quibus præsidium facilè & brevi tem-
+pore consequi posset: nec omittit quidquam quod
+perturbatis rebus non tam humana societas, quam
+Christiana charitas, & licentia religiosa suaderi posse
+permitteret. Verùm Spadones, qui hucusq; Regem
+præstigijs & fallacijs involverant, nunc quoque in
+summa rerum, sui incurium esse fecerunt: Nec igna-
+viâ solùm duce hæc gesta sunt. Aliud erat virus, quo
+isti Eunuchi Regem præcipitarunt. Semiviri isti
+passionum suarum, more sexus cui accedunt, impo-
+tentes, non defensionem Principis, sed excidium pro-
+cura-
+[BSB p. 81]
+apud Chinenses, Caput VIII.
+61
+curabant: atq; ut vindictam dudum ante læsi infer-
+rent, in propriam usq; perniciem cum hoste conspi-
+rârunt. Causas dirarum paucis accipe.
+Antecessor Regis idemq; frater, cùm esset natura
+timidus, & ferè puer ad Imperium assumptus, ita af-
+sueverat istiusmodi hominibus subesse, ut vix pedem
+absq; eorum nutu moveret: Omnibus rem indignè
+ferentibus, maximè frater aliquoties Regem anima-
+vit, ut jugum excuteret; ajebatq; sibi habenas Im-
+perij concederet: visurum eum quantò magis ipse
+Rempublicam, quam Respublica illum foret guber-
+natura. Eunuchi hoc minimè ferentes, egerunt ut
+importunus monitor palatio ejectus, non posset pro
+libitu germanum muneris commonefacere. Atta-
+men illo septimo Imperij sui anno morte sublato,
+sine suffragijs semivirorum in fratris humeros, qui
+modò rebus præerat, devolutum est Imperium. Hic
+enimverò in Eunuchos inquirens, excussit perdito-
+rum hominum malè partam potentiam: Primus pro-
+pter plurima, de quibus arguebatur, crimina, aliquot
+milliones auri fisco & inquisitioni Regiæ intulit; ad
+hæc cistas quindecim plenas unionibus ac gemmis,
+exceptâ pretiosâ supellectili, Rege potiùs quàm Spa-
+done condigna: Hoc pro meritis depilato, nunc
+hunc, nunc illum divexans, Thesaurum suum Rex
+perquam ditavit. Quæ Regiæ tamen indoli semper
+innascitur clementia, non sustulit omninò hydram,
+sed temperavit tantùm, non extinxit, sed compescuit.
+Rebus suis alioquin immortaliter consulturus, si
+perpetui mali fomenta, indigna hâc commiseratione
+penitùs excidisset. Ab his igitur ad militiæ Præfe-
+ctos & Belli Duces conversus, eos fovere cœpit: at
+nimiùm brevi favore: Reperit indignos affectu Im-
+peratorio, quos deprehendit timere mortem magis,
+quàm
+[BSB p. 82]
+62. De initio & progressu Missionis Soc: Iesu.
+quam ruinam Reipublicæ. Ergo aversus ab his quo
+que, ad Legatos exterarum gentium conversus: si-
+mul ubi hos muneribus inhiantes, & officio suo ma-
+gis deesse, quam commodo animadvertit; supra alios
+detestatus, quò se verteret non advertit: revolutus
+ad illos demùm, quos anteà abalienaverat. Restituti
+in thronum Eunuchi rabiem dissimulârunt, vindi-
+ctæ nunquam obliti, nunquam fidi reconciliato, stu-
+duerunt mille modis Principem decipere; Palatij
+thesauros abscondere; annonam militarem seditio-
+nibus suscitandis defodere; consilia cum latronibus
+clam serere; damna per hos illata contegere; nil de
+periculo palam imminente admonere; relinquere
+Principem suo judicio, quocum visus erat anteà in
+homines malè feriatos peccasse: Donec tandem
+ipsas urbis portas attentantibus eas perduellibus, ne-
+fariè recluderent, hostemq; primi hostium salutarent.

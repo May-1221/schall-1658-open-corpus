@@ -1,0 +1,252 @@
+# Historica Narratio (Vienna, 1665) — Latin source for Episode 6
+# Source copy: Bayerische Staatsbibliothek bsb10569877
+#   Viewer: https://www.digitale-sammlungen.de/en/view/bsb10569877
+#   OCR:    https://api.digitale-sammlungen.de/ocr/bsb10569877/{page}
+# Range: BSB 數位影像第 52 頁中至第 58 頁（印刷頁碼 32–38）
+#
+# WORKING TEXT, not a diplomatic or fully proofread edition.
+# Method: BSB hOCR -> long s normalized; ligatures ae/oe expanded; q; -> que;
+#   running heads, signatures and most catchwords removed; line-end hyphens
+#   joined; OCR f/s and similar confusions corrected automatically against a
+#   Latin Hunspell dictionary; then the spots listed in notes.zh.md were
+#   checked against the IIIF page images and corrected by hand.
+#   Line breaks follow the printed page. Some OCR errors certainly remain;
+#   the Chinese translation was made while reading the OCR together with
+#   the page images where the OCR was unclear.
+# Original spellings kept (j for i, Chinenses, Regij, etc.).
+
+[BSB p. 52]
+Jam quae sermonibus, & Chriftianarum Iconum
+repetito aspectu per diem identidem in aula repraesentabatur
+ratio Divinae legis, animo infixa altius
+recurrebat quoque nonnullis in somno : nisi quoque
+non minùs per quietem interdum loqui Deum retè
+dicas, & negotia sua cum homine a turbarum
+diurnarum strepitu avocato agere. Quaedam ex Ethnicis
+videri sibi visa est virum venerabilem & grandaevum,
+qui librum precum ostenderet insignitum à
+fronte paginae nomine Sanctissimo Domini JESV,
+quale Catechismi libello praefigitur, juberetque
+librum illum evolvendo, omnia, quae in eo continerentur,
+memoriter addiscere: Cumque illa ruditatem
+suam praetendens excusaret, institisse iterums
+dicentem, nec multa esse, nec difficilia: quò tamen
+faciliùs edisceret, Evnuchum Vam Josephum nomine
+accerseret, ipsum singula edocturum. Sequenti
+die ipsa unam è sodalibus invisit, quae non ante dies
+multos Christiana effecta librum Catechismi à lectione
+in mensa apertum reliquerat: viso ibidem Sanctissimo
+nomine Jes v, qua forma ei pridie ostensum fuerat,
+plurimùm gavisa non jam somnium, sed vera
+se vidisse agnoscit, & accersito Josepho, instructa de
+more, & baptizata est. Agatha, quam suprà nomi­
+
+[BSB p. 53]
+navi exaggeratae bonitatis & lenitatis faemina, vix
+quarto à susceptoBaptifmate die, nescio quâ suâ culpå,
+dignitate quâ eminebat excidit: Ethnicae exinde
+insultare, desertamque Pagodum religionem afflitae
+exprobrare coeperunt: Ignara quid responderet,
+& simul verita proposito fidem demere,
+dixit, se nondum Christianam esse; plecti autem
+hoc ipso,quod differret amplecti veritatem: moras,
+quas hactenus nexuisset, hoc flagro corripi: non defuturam
+se vocanti D E o quantocyus, modo vicissim
+amissa dignitas coelitùs restituatur.
+Superveniens Josephus monuit non esse agendum
+conditionibus cum Deo: à tali petitione protinus
+desisteret, si D E O placere optaret ; affluentem
+Der liberalitatem certa praestolaretur; ubi obligationi
+suae priùs ipsa satis fecisset. Paruit illa seque
+ignorantem peccasse paenitens, quando minimè cogitavit,
+inopinatò post quartum diem in pristinum
+dignitatis gradum restituta est. Helena supra memorata
+cupiens nativae suae pulchritudini, quae ibi
+terrarum rara est, gratiae nonnihil addere, inaures
+pretiosissimas appenderat: verita, ne istud oculos
+Josephi, qui de hac re jam monuerat, offenderet,
+ejus conspectum fugiebat; quod advertens alia,
+licet inferforis esset ordinis, audacter tamen flagellum
+ex funiculis, quod ipsi miserat Pater Adamus,
+proferens, ambitiosam foeminam allocuta :
+Helena, inquit: Pater & Magister noster Adamus
+hoc ad me misit; ut illo tibi arguendae vanitati tuae
+quinquaginta ictus infligam; illicò nacta est monito
+obsequentem; statim inaures detraxit, nec unquam
+posteà appendit.
+Alia multùm anxia ut gradum faceret ad ampliorem
+fortunam, quando jam octennium immota
+
+[BSB p. 54]
+substiterat, quasi per jocum Josephum allocuta di
+xerat: si desiderata mihi à Deo impetraveris; statim
+Christiana ero: non abnuit Josephus sponsionem;
+quia mulierem magnanimam, & ad alias convertendas
+idoneam noverat; veteri scilicet primaevae Ec
+clefiae confidentia in DEVM: DEO quoque obsecundante,
+ut nonnunquam solet, piae simplicitati.
+Ex improviso erigitur illa; sed immemor-promissi,
+nocte intempesta adstare comminantem sibi quendam
+augustioris vultûs videt ; & alterá die à Josepho
+repetitis animadversionibus impulsa, dicto tandem
+obaudiens, Baptismum expetijt.
+Die natali Regis, cùm Caecilia ex Gynaeceo Regio,
+mensae Regiae inferret jusculum ex farina ductili
+(prout Sinis omnibus cujusque natali die moris
+est) & casu effudisset, quòd haec culpa non solùm
+esset mali ominis, sed etiam negligentiae in virtutibus
+ac pietate indicium; unde & palam confundi
+à Deo, & insuper ab hominibus ex ista offensione
+rigorosè castigari esset promerita ; à socia, itidem
+Christiana, ut ad Divam Virginem recurreret, admonita,
+statim ei votum ducenties recitandi Rosarium,
+si acerbiùs reportaret nihil, emisit; Rex praeter
+morem placatior, in risum versus, amaene vultu
+Caeciliam intuens nec objurgavit quidem.
+Erat inter Ethnicas alia Sum cognomine admodum
+procax ; quae obstinato animo Christianas
+passim lacessebat, nunc convitijs, nunc calumnijo
+incessens; Nocte per quietem visa est illi catervas
+Daemonum, qui eam violenter abripere conarentur:
+sed simul manum in aëre destinata cohibentem sus
+pexit, audivitque vocem: filiam hanc DEI nolite
+tangere; Visa simul videre Agatham è Sociabus in
+obsequio Reginae cum vexillo Crucis ducentem
+
+[BSB p. 55]
+agmen Virginum eximiae venustatis, quas invitaretur
+sequi: velle se quidem, sed non audere respondit
+ista, nondum Baptismo ablutam: Tum Agatha:
+pro te, inquit, nunc spondeo: cùm protinùs, ut sibi
+haec videbatur, insequentem fecit. Die proximo
+Agatham invisit, eamque supplex sponsionis admonet,
+nec multò post eâdem spondente Baptismum
+suscipit.
+Alterius vitae, sacrum amuletum, quod Agnum
+Der dicimus, in periculo praesidium fuit: Duae Ethnicae
+inter se contenderant occasione Evnuchi alteri
+earum ab obsequijs, & in alteram probrosius
+invecti. Haec muliebri animo vindictam de emula
+meditans suspendio seipsam, quòd sciret hoc pacto
+aemulam quoque vitâ exuendam, interemit. Dum
+igitur & ista trahitur; supervenit Miab ChriftianoMaura,
+& ad judicium raptae sacrum amuletum
+collo inljcit, monetque Sanctissima nomina Jct SV &
+MARIAe identidem invocare. Valuit in Deum fiducia:
+Namque haec, quantumvis fuisset causa mortis
+alienae, duobus solùm dignitatis gradibus dejecta,
+& viginti duntaxat ictibus percussa, dimittitur:
+altera, quae altercantibus eisdem otiosa adstiterat,
+officium omninò perdidit, & insuper quadraginta ictibus
+concussa fuit : Evnuchus, qui insolentius erat locutus
+è Palatio ejectus bonis omnibus & officio privatus
+; alius qui accusaverat, longissimè in exilium
+pulsus: sola quae Agnum DEI portabat, facta innocentiae
+alienae, hoc est, ejus cujus symbolu à collo
+gestabat, particeps: postea tamen & ipsa admissum
+nefas vitamque Baptismo, consueto, non vindictae,
+sed gratiae genere expiavit.
+Aquae lustralis aeque admirandi effectus fuêre :
+Non una, sed ferè omnes, imò & nondum Christianz
+
+
+[BSB p. 56]
+nae has imitate, aquâ istâ maculas faciei eâ facilita
+te abluebant, quasi unguentum esset ad hoc compositum.
+Nam si quae naevum aliquem, aut maculam
+praesertim in facie enasci animadvertisset; haec continuò
+ad imaginem Salvatoris properans, ibi se prosternens,
+cruce aquâ efformatâ tanquam unguento
+tangebat maculam, quae illicò abstergebatur: mira
+virtute non tam aquae lustrali, quàm fidei fervori
+communicata; & Divina bonitate, quod fecerat in
+primitiva Ecclesia, nunc quoque per signa Infideles
+erudiente; quibus qui instruerent,praecones veritatis,
+propiores esse non possent.
+Accidit è Chriftianis unam coram sacra imagine
+confidentiùs conqueri, quod Christus eam non
+tanquam filiam respiceret, quae tam diu Christiana,
+ad nullum dignitatis in Palatio officium promoveretur;
+Putabat licere sibi cum matre filiorum Zebedaei
+temporalia pétere. Sed mox erroris est monita.
+Vix querelam finierat, cùm cadens in terram similis
+emortuae, sensit in facie ardorem, qui in pustulas
+erumpens eam turpiter faedavit, atque aegram mense
+integro lecto affixit: reliquis exemplum praebens,
+& ambitionis punitae, & instituendae rectius preca
+tionis.
+Eunuchi aliquot Regiarum foeminarum Procuratores,
+quòd viderent heres in accipiendis Rosarijs,
+reliquiarijs, imaginibus, alijsque Christianae rei adminiculis
+sibi praeferri: cum tamen ipsi prius Baptismum
+percepissent; non tantùm conquesti sunt; sed
+étiam unanimi consensu se imposterum non ita templum
+frequentaturos conspirarunt. Verùm non tulerunt
+inpunè procaciam: Eâdem namque die unus
+eorum in ignem cadens ambusto crure quinquaginta
+dies decubuit; alius ius per errorem cum alijs eri-
+
+[BSB p. 57]
+minosis comprehensus & confestim crudelissimè coe
+sus, nec rationem sui dare permissus est ; Tertius
+febri ardente correptus vix mortem evasit; Quartus
+toto corpore scabie scaturiente tardissimè convaluit;
+alijs pro turpi ignavia, & inconsulto murmure
+non absimili paene subinde plexis.
+Majori planè prodigio simile fuit posteà, Regno
+bellis cladibusque perturbato, nonnullas istarum
+mulierum Christianae professionis perseverasse
+tenacissimas: Aliae viris in matrimonium collocatae,
+nihil ideò fidei D E o datae remiserunt: Aliae quòd
+nollent nubere, in parentum domo coelibem vitam
+etiamnum ducunt. Placet Helena meminisse, locum
+omninò inter Christianas pro virtute heroinas
+promeritae: Haec jussu Tartarorum Regis, ad palatium,
+unde fugerat, vocata, uni ex nobilibus Tartaris
+dono consignatur, is eam domum jam ducebat.
+Ubi ad fluvium, qui per atria Regia varijs meandris
+discurrit, deventum fuit; quòd putaret (nec vanè)
+se pro concubina abduci, è ponte praecipitem sese
+in flumen dedit; tamen inde extracta, ob tibiam è
+casu laesam dimissa est, vel ita voti puritatis vindicandae
+compos: domi suae sibi deinceps & Deo vacavit..
+
+Ex eâdem cognitum posteà, quis Regis versus
+Christianam legem tùm animus fuerit. Referebat
+illa Regem viso libro & vitâ Christi, quam Pater.
+Adamus obtulerat, in aula sua deambulantem interjectis
+crebrò suspirijs, in haec interdum verba
+rupisse; & quis hec audita, quis lecta mihi explicabır?
+lectione ac sermonibus commotum coelitùs animum
+testatus. At pròh fatales Principum, & fatuae, si
+aliorum praetereà, certè Sinenfium Regum latebrae!
+Tota apud istos veneratio Majestatis ab abdito est
+
+[BSB p. 58]
+censentur minus dignè imperare, nisi auferantur
+extra consuetudinem eorum, quibus imperant:
+DEvsè contrà percipi palam, & cognosci amat..
+Ita neglectam hujus cognoscendi occasionem Rex,
+- caetera rerum maximarum, optimarumque capacissimus,
+hoc ipso anno suâ culpâ planè perditus luit.
+Sunt in Regno Chinensium praeter innumera oppida
+muris cincta, urbes frequentissimae. Inter has
+dignitate & amplitudine plerumque majores & quasi
+metropoles Provinciarum ac Regnorum centum
+quinquaginta novem. Ex his hactenus nulla à perduellibus
+occupata aut direpta, quamvis ex alijs
+plures captae aut incense: Adhaec quas occupaverant
+iterum dimiserant, solisque urbium populationibus
+ac direptionibus contenti, ut vagi latrones per Imperium
+grassabantur. Verùm anno praesenti, qui
+decimus tertius erat Regis à suscepto Regno, quo
+ipso ingressa Chinensium aulam Dei cognitio, ab
+ejus Principe male neglecta fuit, praedones ad capiendam
+& depraedandam urbem eam animum
+adiecerunt, ex qua primus familiae hujus Imperatoriae
+Monarcha Húm Chù dictus, fuit oriundus.Inde
+scelestis ab insessa hac civitate animus accrescens
+ad Imperium universum occupandum, ut posteà
+dicemus, prorupit: Quo fluctu abforptus Imperator
+folio excidit, vitamque infami laqueo
+infelix abrupit.

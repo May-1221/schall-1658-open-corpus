@@ -1,0 +1,255 @@
+# Historica Narratio (Vienna, 1665) — Latin source for Episode 2
+# Source copy: Bayerische Staatsbibliothek bsb10569877
+#   Viewer: https://www.digitale-sammlungen.de/en/view/bsb10569877
+#   OCR:    https://api.digitale-sammlungen.de/ocr/bsb10569877/{page}
+# Range: BSB 數位影像第 24 頁下半至第 31 頁上半（印刷頁碼 4–11）
+#
+# WORKING TEXT, not a diplomatic or fully proofread edition.
+# Method: BSB hOCR -> long s normalized; ligatures ae/oe expanded; q; -> que;
+#   running heads, signatures and most catchwords removed; line-end hyphens
+#   joined; OCR f/s and similar confusions corrected automatically against a
+#   Latin Hunspell dictionary; then the spots listed in notes.zh.md were
+#   checked against the IIIF page images and corrected by hand.
+#   Line breaks follow the printed page. Some OCR errors certainly remain;
+#   the Chinese translation was made while reading the OCR together with
+#   the page images where the OCR was unclear.
+# Original spellings kept (j for i, Chinenses, Regij, etc.).
+
+[BSB p. 24]
+Incidit in eadem tempora funesta toti Chinensium
+Imperio motuum civilium collisio. Pacatam
+per complures annos Rempublicam rerum novarum
+cupidi, uti fit, discessione adversus Regem facta turbaverunt.
+Rex ut istorum audaciam frangeret finitimorum
+Tartarorum copias excivit, ulturus dome-
+
+[BSB p. 25]
+domesticorum improbitatem flagro exterorum; quo tamen
+postea concussum corpus regni universum, &
+pars sincera cum scelesta indoluit. Pulsis anno
+sexcentesimo quadragesimo quarto supra millesimum
+rebellibus, Tartari audacia ut victoria elati
+pro arbitrio Regnum ac Regem, quà ipsi vellent flectebant.
+Futuri imposterum stipatores Imperatorij
+lateris, jusserunt indigenas omnes relictis aedibus ac
+supellectili demigrare ab urbe in suburbia; hortis
+ac villis Pequino vicinioribus in propria emolumen
+ta translatis. Hoc turbine rursus perculsi, qui in
+urbe Regia morabantur Patres, aedibus proscribuntur
+& agro propè muros sito, unde victus potissimum
+suppetebat; loco insuper sepulturae P. Matthaei Riccij
+adempto, cujus viri memoria pro praesidio illis
+erat apud Chinenses superstitiosos Majorum suorum
+cultores. Jamque urbanis etiam sedibus periculum
+imminebat, quando de violentia modestè interpellatus
+Rex singulari diplomate; quod varijs in
+locis affigi jussit, indemnitati Patrum cavit & deperdita
+omnia à Regulis, ad quos devenerant recepta, possessoribus pristinis restitui ac confirmari
+mandavit, causâ praetensa, quòd de Rege & Imperio
+(ut inquiebat: ) benemeriti adhuc eodem in
+obsequio Regio occuparentur. Regis exemplum
+illicò secutus Magistratus, ad quem dimensio agrorum
+pertinet à biennio ademptum agrum, nullo praeterea
+procurante reddiderunt, auxeruntque impe
+trata quin etiam à Rege duplo majori loci portione
+cum adjecta Villa: Domum autem non solùm
+intactam, sed & quadruplo auctam
+servavere.
+
+[BSB p. 26]
+CAPUT II.
+Patres ad reformationem Astronomicarum
+Ephemeridum seu Calendarij Sinici animum
+adijciunt.
+Regia Imperatoris Chinensium benevolentia
+iterum prosperè è tenebris in publicum eluctati
+Patres demerendae sibi constanter gentis
+ad conversionis animarum ulteriùs promovenda lucra
+occasionem ex Calendarij Sinici Astronomiaeque
+in integrum restitutione ceperunt. Commune id
+fuerat votum Regis ac Magistratuum, qui nonnihil
+defectuum in temporum motuumque caelestium
+quos scrupulosè observant praedictionibus jam pridem
+notaverant. Tercentum octuaginta ferè anni
+abierant, ex quo nihil in calculis Astronomicis immutassent;
+cùm aliàs consvessent propter artis necdum
+apud ipsos ad principia certiora deductae imperitiam
+identidem aliquid calculis addere vel demere;
+experientia Magistra supplente scientiam. Inter
+quatuor mille annorum supra septuagies limam
+& correctionem acceperant Ephemerides. Postremus
+earum reformator Coxeukim visus erat prioribus
+plus studij in eam rem contulisse; nam qui ejus scripta
+emendaret, hucusque non fuit, seu quia propè
+verum accederet ejus omnis doctrina, seu quia errorum
+infrequentia supervacaneam moneret esse
+censuram. Aequationem solis & anni stabiliverat:
+modum computandi tam declinationem solis, quàm
+Ecliptica invenerat; Epocham in hora & radice
+Solstitij Hyberni constituerat; anuı etiam quantitatem
+dimensus, ultra gradus integros minutorum
+viginti quatuor, secundorum viginti quinque esse
+
+[BSB p. 27]
+sua opinione statuerat; loca denique siderum cum
+processionibus Aequinoctiorum pro eo tempore notaverat
+(erat tum annus Christi millesimus ducentesimus
+octuagesimus primus ; decimus octavus au- tem
+Celiba, ejus qui ex Tartarorum prosapia ortus
+Sinense Imperium occupaverat) signato in loco Solstitij
+hyberni nono gradu constellationis Ky, numerando
+juxta Zodiacum, quam constellationé à stellâ
+tertiae magnitudinis in ipso ipso acumine sagittae Chyronis
+erat auspicatus: motum insuper Lunae ejusque
+latitudinem supra priores auxerat: Postremo alterationem
+constellationum juxta Aequatorem cognitam
+& traditam unâ cum longitudine dierum ; Punto
+ortus & occasus solis designaverat : Omnia
+prope verum. Experientia nihilominus postea patuit
+defuisse nonnulla traditae doctrinae, non describebatur
+Excentricitas orbium, non motus Angis solis,
+quam is in solstitio aestivo, ubi tum versabatur,
+immobilem reliquerat; aliaque hujusmodi nec parvi
+momenti praeterierat: maxime in calculo Ecclipsium
+solarium segnior visus: Quae plurimos paulatim
+errores induxere: factumque ut anno Imperij
+Ciunchin qui ultimus ex familia Chum regnavit annis
+sexdecim, classis mathematica in praedicenda
+Ecclipsi solis à vero aberraret: quod cum Rex observasset,
+Praesidem Tribunalis Rituum advocat.
+jubetque Astronomia praefectum admonere erroris,
+edicens, quod si iterum exerraverint, non inpunè
+laturos.
+Qui calculo praeerant responderunt, se in methodo
+suâ nec jota unum mutare unquam ausos; nec
+posle quam à majoribus accepissent rationem observandi
+dimittere: latere itaque ignorantes quae errorum
+fit causa: olim calculum exactiorem fuisse
+
+[BSB p. 28]
+Antiquioribus, nec tamen ideò undequaque exacum,
+ubi uno vel altero horae quadrante aberrarint
+& ipsi: Eosdem horas integras, & aliquando dimidias
+dies neglexisse. Ita suae imperitiae inane suffragium
+petebant isti ex sola Majorum suorum ignorantia.
+
+Erat ex Praefidentibus TribunalisRituum, ad quod
+ista spectant, Doctor Sin Paulus non minus Patrum
+fautor, quam ex animo Christianus; qui hanc ipsam,
+de qua meminimus antea, Ecclipsim cum dicto Praeside
+alijsque praeterea multis praesentibus observarat
+ex calculo Patris Joannis Terentij, quem secum
+confulto adduxerat, exactè prognosi suae respondente.
+Hanc verò stabiliendae Patrum Missioni occasionem
+accommodans, cùm audisset Mathematicos
+ob admissum errorem puniendos esse, prudenter &
+ipse defectum in methodum calculi Sinici magis,
+quam in ipfofinet Chinensium Astronomos rejecit,
+docuitque unà posse mutuari ab Europaeis hominibus,
+Legis divinae Magistris rationem calculi sincerioris,
+quem Regi indicarent; atque ut monita firmaret.
+tractatum de Ecclipfibus, quem Pater Adamus
+Schall Germanus, (ex cujus literis ista excerpimus)
+tum adolescens, atque in urbe Regia commoratus,
+ut se in literis Sinitis exerceret, duobus
+libellis erat complexus, in candidissima papyro impressum
+Magistratibus obtulit; effectumque est ut
+accedente Regio consensu nemo penitus Reformationi
+Ephemeridum Sinicarum contrairet. Nam
+haec omnia cum Praeses ad Regem retulisset; respondit
+Rex: scio quod primus familiae nostrae Imperator
+voluerit Calendarium à Tartaris relictum corrigere,
+sed fortè Bello impeditus, vel caepta prosequi non
+potuit, vel absolvere: Tribunal vestrum quid hac in
+re
+
+[BSB p. 29]
+se agendum fit videat, & ad nos referat. Statim ergò
+retulerunt Doctorem Paulum non solum scire ea
+quae ad Reformationem Calendarij pertinent, sed
+eundem etiam pro eodem tempore in Tribunali Rituum
+Assistentem Praesidis agere ad quem cura Calendarij
+immediatè spectat: Proindè judicare se
+dandum ipsi de more diploma cum officio, quo quid
+agendum suâ industria ipse perspiciat.
+Concessit Rex omnia, atque è vestigio Paulus
+hoc onus in se suscipiens libellum Regi obtulit, in
+quo immediatè ad Astronomiam pertinentia decem
+puncta collegit, in quibus sui errare probabantur;
+addidit ad observationem decem genera instrumentorum,
+aliarum denique Matheseos partium, vel ad
+eam aliquomodo spectantium (quales sunt Arithmetica,
+Geometria, Hydraulica, Musica, Optica) subjunxit,
+quas scientias Astronomie adjutrices & quasi
+collaterales vocabat; decem quoque aliarum genera,
+non ita ut superiora, valde tamen ad perfectionem
+artis consequendam necessaria proposuit:
+Quare magnam doctrinae opinionem non solùm
+apud literatos toto Regno, sed maximè in Regia
+consequutus est. Latebat interim Apelles post
+tabellam Pater Joannes Terentius, vir in omni literarum
+non minus quam virtutis & humilitatis studio
+versatisfimus, quique cùm apud Europae Principes hac
+ipsa de causa esset futurus in honore, maluit tamen
+apud Sinas pro Christo exulare, quam in patria gloriosus
+vivere. Hunc ergo Regi hac occasione praesentatum
+operi corrigendi Calendarij suffecturum proposuit;
+idemque praesens tum in urbe solus cum Patre
+Nicolao Longobardo; solus etiam negotio praeficitur.
+Rex deinceps caepta quoque collaudavit;
+atque ea quae fabrili manu indigerent (qualia erant
+
+[BSB p. 30]
+instrumenta varia) per Tribunal Edilitatis jussit ad
+nutum Doctoris Pauli & praescriptum Patris Terrentij
+confici: Ea ex robusta materia permaxima,
+limbo tamen & regula ex auricalcho ad commodiorem
+Graduum ac minutorum inscriptionem perfecta
+sunt. Vix Pater rudimenta operum Mathematicorum
+jecerat, cum Tartari irruptione non amicè
+ut nuper, sed hostiliter factâ omnia perturbant, &
+ipsemet eodem anno satis cedens inceptum opus,
+non abjectum, deferuit.
+Pacatis tumultibus Doctor Paulus iterum dato
+libello primum fassus est se quondam PatriMatthaeo
+Riccio familiarissimum fuisse, & plurima Astronomica
+ab eo percepisse, quae postea ejus è Societate
+Successores eâdem industria strenuè promovissent,
+sibi comperta, maximè circa Ecclipses computandas,
+& verissima; juberet proinde Rex Patrem
+Adamum Schall cum Patre Jacebo Rho in locum
+Terentij succedere operi prae manibus versanti.
+Assensit illicò Rex jussitque; Magistratus urbium, ubi
+degebant illi, omnia ad iter necessaria praebere ;
+voluitque postquam in curiam pervenissent, more usitato
+caeterorum Magistratuum, tametsi officium
+inter eos nullum haberent, ab illis palatium ingressis
+salutari.
+Novum opus feliciter auspicantibus placuit, primùm
+intra domesticos parietes omnium motuum
+caelestium & Ecclipsium rationes; hoc est Astronomiam
+totam, eaque quae ex Arithmeticis & Geometricis
+alijsque; Mathematices partibus hanc sustentant,
+vel ad eam quoquo modo pertinent, Sinitè
+reddere; deinde compositos libros subinde Regi
+offerre, additis una instrumentis, quibus Principem
+delectari non obscurè constabat. Demùm
+
+[BSB p. 31]
+molem universam operis in tres classes dividere,
+quarum prima ad artem Introductoria foret &
+quomodolibet Astronomiam adjuvantia complecteretur:
+Altera Theoriam planetarum, Ecclipsium
+ac Fixarum, earumque omnium tam computandi
+quàm dimetiendi methodum indicaret: Tertia
+pro facilitando calculo omnia ad confectas Tabulas
+referret, ita ut nulla opus esset solutione Trianguli,
+vel labore qui Mathematicos á studio novae Regulae
+posset deterrere. Haec singula Centum quinquaginta
+libellis comprehensa, quinque plus minus
+annorum spatio, assiduo labore compilata, ac tum
+à Doctore Paulo Sinitè limata prodierunt in lucem:
+Hac insuper re felices quod Virum in eo nati
+essent, qui non minus facilitate & elegantia styli
+quam subjectae materiae notitia omnia & ornaret &
+illustraret.

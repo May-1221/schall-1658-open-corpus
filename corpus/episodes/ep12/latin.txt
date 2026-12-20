@@ -1,0 +1,284 @@
+# Historica Narratio (Vienna, 1665) — Latin source for Episode 12
+# WORKING TEXT, not a diplomatic or fully proofread edition.
+# Source copy: Bayerische Staatsbibliothek bsb10569877
+#   Viewer: https://www.digitale-sammlungen.de/en/view/bsb10569877
+#   OCR:    https://api.digitale-sammlungen.de/ocr/bsb10569877/{page}
+# Range: BSB 數位影像第 99 頁上至第 106 頁中（印刷頁碼 77–84），第九章「Simul ab urbe discesserunt perduelles…」至章末「…baptizatos excurrerit.」
+# 校讀：長 s 改為 s；f/s 混淆先以拉丁文 Hunspell 字典自動校正，再人工改正明顯 OCR 誤讀；拼音人名照書影原樣保留。可能仍有少數未改的 OCR 錯字。
+
+[BSB p. 99]
+(...)
+Simul ab urbe discesserunt perduelles, simul ab
+aula per incendiarios exorsæ flamma. Quasi dato
+signo è Regia ad conflagrationem, primum urbis
+portæ pulcherrimis operibus supra muros elevatæ,
+deinde Magnatum ædes, postremò domus reliquæ
+illuxerunt, Adhibitus pulvis pyrius momento ferè
+temporis universa incendit. Placet solius Regiæ ja-
+cturam apponere, quando plurima essent, quæ tunc
+consumpta absq; exaggeratione defleri possent. In-
+nitebatur illa columnis septuaginta duabus: harum
+singulæ basibus ex marmore per quodlibet latus cu-
+bitorum decem, altis cubitos quinq; insidebat: Quod
+eminebat de basibus ( plurimum quippè terrâ abscon-
+debantur ) ad excipiendas columnas in ambitum, ita
+aptatum erat & circumscriptum, ut perexiguum su-
+peresset ex superficie basis, quod ambitus incumben-
+tis columnæ non occuparet. Ex quo colligi potest
+vastitas & proportio columnarum, quæ, quòd perma-
+xima esset, non poterant illæ, nisi ex conjunctis tra-
+bibus, quas Provincia Sù chuen hinc ad Noto-Lybicum
+excurrens quingentis & ampliùs leucis, subministra-
+verat, fabricari. Non utuntur Chinenses lapide ad
+substructiones & ædificia eminentia: sed compactas
+trabes circulis sive fascijs ferreis colligant, ad mo
+dum quo mali navium grandium construuntur: tum
+vernice Chinensi compactas lævigant, totas demùm
+auro obducunt, ad eximium fulgorem intuentibus.
+Pavimentum vario & picto marmore constratum,
+trabes ad proportionem columnarum ingentes, &
+dean-
+[BSB p. 100]
+78
+De initio & progressu Missionis Soc: lesu
+deauratæ mirâ varietate distinguebant. His magnæ
+molis tectum, & ipsum tegulis aureo colore fulgen-
+tibus imminebat. Cætera omnia Palatij ornamenta
+eâdem arte ac luce fulgebant. Ubi exustis columnis
+ac fulcris subtractis moles hæc corruit, fragor editus
+est tantus, qui ad decem stadiorum spatium distin-
+tiffimè auditus excurrerit. Dum flagrat latrocinio
+& igne urbs amplissima, quis credat Europæorum
+diversorium ab utroq; exitio fore immune? Rede-
+untem è domesticis ad ædes famulum, tres prædo-
+num insecuti, unà domum intrant; blandis tamen
+paucisq; salutati, & exire rogati à Patre Adamo,
+persuadentur ædes dimittere intactas. Dum exigun-
+tur isti, alij per posticum effracto muro irrumpunt:
+Ad hos etiam Pater: Eja! inquit, alienas domos hâc
+industria ingredi mos militum non est, sed latronum:
+cavete hanc notam Provinciæ vestræ hinc receden-
+tes inurere, quòd hominum perditorum more au-
+deatis tam atrocia præter humanitatem. Mirum!
+Nil opponentes per easdem rimas, quâ fuerant in-
+gressi, è vestigio erumpunt. Adversùs ignem, cùm
+nulla valeret eloquentia, alia, quæ hospitem impor-
+tunum arcerent, subsidia procurata sunt. Cereis
+Agnis Dei res gesta, ac Numinis auxilio implorato,
+singuli singulis tectis injecti. Ardebant in orbem
+vicinorum omnium ædes, nec dubium erat Patrum
+domicilium codem mox incendio involvendum:
+Famuli saluti quisq; suæ prospicientes, quâ datâ por-
+tâ effusi, quò spes ferebat, improvidi vagabantur:
+Soli duo cum P. Adamo perstiterunt. Addiderunt se
+istis non multò post complures è viciniâ, qui, quòd
+prohibente flammâ domûs ostio exire non possent per
+aversam partem ad etiamnum intactos diverterunt
+quæsituri salutem. Horum unus sagittam collo infi-
+xam;
+[BSB p. 101]
+apud Chinenses, Caput IX.
+79
+xam; alter brachium tormenti globo fœdè lacera-
+tum secum attulit: Christianus hic ab annis aliquot
+non confessus, pœnam hanc supinæ suæ negligentiæ
+adscripsit; uterq; balsamo, quâ potuit arte juvari,
+curatus est. Suspicatus interea Pater Adamus, quod
+erat, nonnullos è vicinis in hac desperatione more
+patrio sibi mortem nefariè illaturos, proximas ædes
+nondum Vulcano sacras petit; ubi in recondito con-
+clavi septem viros ac mulieres laqueis collo infertis
+pendere reperit. Duo, dum adhuc palpitarent, re-
+sectis laqueis vitæ redditi, atq; ad cæteros, ut recrea-
+rentur, transmissi.
+Verum crudeli elemento visus fuisse immanior
+latro: quibus ignis parcebat, ipse jam dedignabatur.
+ignoscere. A muro, cui Patrum ædes erant proxi-
+mæ, prospiciebant incendiarij, solas illas reliquis
+omnibus circumflagrantibus intactas. Quocirca
+multis in eas tormentis displosis iteratâ voce incla-
+mabant socijs, ut Templum DE I tandem incen-
+derent. Fecêre quod poterant; sed non perfecère.
+Miram sacrarum rerum virtutem: septies ignem
+inijci in eam partem domus, quæ plateæ adhæret,
+Pater Adamus, oculis coram aspexit; at, ubi flam-
+mam arida concepisset, septies quoque sua spon-
+tè extinctos ignes. Ampliùs istud portento simile;
+quòd è vicinâ urbis portâ tantus ardor in has ædes
+incubuerit; ut ejus in atrijs nemo posset consistere,
+titionibus atque carbonibus undequaque constratis s
+ipsis quoque quæ ad faciendam umbram ibi fuerant.
+plantatæ arboribus, per astum desiccatis folijs pro
+virore hyemem præsentantibus. Neque tamen hoc
+calore adjutus ignis, quem injecerant, extinctus
+est. Urserunt incendium latrones comportatâ ad
+ostium magna sarmentorum strue storeis obvolutâ
+ac
+[BSB p. 102]
+80
+De initio & progressu Missionis Soc: Iesu
+ac succensâ; At sereno & placido cælo repentè ven-
+tus exortus inflammata struem in sublimè extulit, at-
+que per passus supra quinquaginta deportavit ad fa-
+num Idolorum, totumque illud delubrum impietatis,
+ne quidquam repugnantibus, qui servare molieban-
+tur, delevit: Vero De o jam tum præparante aream
+illam novæ Ecclesiæ sibi posteà eodem in loco ædifi-
+candæ.
+Labores quoque Mathematici, Divinæ providen-
+tiæ cordi fuerunt: quibus scilicet ad promovendum
+Divinum cultum opportunis hactenus instrumentis
+gravissimum fuisset Patres spoliari. Conduxerat in
+vicinis ædibus cubicula tria Pater Adamus domui
+contigua. In eorum bina tabulas omnes librorum
+Mathematicorum, quibus more Chinensium omnia
+inciduntur, suasque operas; quòd multæ essent, &
+domestica plurimùm cubicula occuparent, intulerat,
+vacuo relicto tertio, quod sub eodem tecto, nullo in-
+terceptum pariete, omninò pervium cæteris cohære-
+bat: Ignis proximi vehementiâ tertium hoc tan-
+tummodò cubiculum conflagravit, adeò prodigiosè
+avulsum à duobus reliquis, quasi cultro foret abscis-
+sum, ut arte non posset exactius auferri: flamma in-
+terim lambente murorum aliquot siccissimas tabulas
+ligneas, nullam earum tamen vel unicâ litterarum
+læsâ, destruente. Erexit postea animum Patris Ada-
+mi hæc in mathematicas artes, ac præsertim Calen-
+darij Astronomici favorem ignis reverentia; ut
+quamvis ab co animum despondisset; ex hujus tamé
+zam prodigiosè servati cura majus aliquod olim
+Christianæ rei emolumentum deinceps speraret.
+A tergo istarum ædium domus erat satis ampla;
+quæ idcircò non tota habitabatur, quòd optaverat
+Pater Adamus ut extrema ejus pars ædibus Patrum,
+qua
+[BSB p. 103]
+apud Chinenses, Caput 1X.
+81
+quæ admodum angustæ erant, amplificandis servare-
+tur. Ignis ergò priore aulâ cum adjectis cubiculis.
+ad solum usq; absumptâ, cùm ad postremum, de quo
+meminimus, atrium pervenisset, ac tigna aliquot
+cubiculorum incendisset; relicto tantum adultionis
+vestigio, nec in aridam materiam ultra desæviens,
+nullo ferente auxilium emortuus, reliquis conclavi-
+bus pepercit.
+Nocte insequente, ad quietem tantisper digressis
+omnibus, ingenti fragore domus tota concutitur, te-
+ctumque omne, atque atria fragmentis tegularum.
+Fragore & ruinas intulit accésus pulvis pyrius, qui à
+fronte domûs servabatur in muro, atq; ex vicino æstu
+ignem conceperat, & in ædes Patrum, quia proximo-
+rum, hâc tempestate detonuit: providente etiamnum
+DEO; ne quos inter multiplicia pericula hactenus
+servasset, uno momento hæc procella contereret.
+Altero, ac sequentibus diebus ijs qui serviebant,
+paulatim reversis, domum verrere, quæ dejecta com-
+ponere, hisque ipsis murorum aperturas ne latroni-
+bus aditus pateret, claudere placuit. Die tamen
+tertia majus; quia inopinatò periculum incubuit:
+Urbani ipsi ac Cives agmine facto domum vallant;
+jamque oppugnare aggressi, primam portam machi-
+nis impetunt; hac collabente in alteram vim parant.
+Alij simul tecta conscendere, lanceis, ac fustibus,
+prout cuivis furor arma ministraverat, malum moliri.
+Non assequebatur scopum improvise furiæ Pater A-
+damus. Varia conjectans, secumque, quid facto o-
+pus, deliberans audacia vim frangere, aut differr
+statuit. Noverat Chinensium ingenium; quorum
+impetus virum; progressus fæminam monstrat.
+Itaq; è domesticis quendam instructum acinace
+Japonico præ foribus constituit; seu terrori futurum
+adver-
+[BSB p. 104]
+82
+De initio & progressu Missionis Soc: Iesu
+adversus furibundos, seu defensioni. Ipse barba ve-
+nerandus in porta occurrit. Ad conspectum viri rese-
+dit furor. Tùm excusantes audaciam, latrones abs se
+inquiri vociferati sunt. Sed quandoquidem recepti in
+domum nulli corű viderentur protinus recessuros se-
+se; ac dicto citiùs abjerunt omnes. Constitit po-
+steà Coryphæos istorum fuisse duos fratres, qui, quòd
+ante menses aliquot pecuniam à Patre Adamo mu-
+tuam petijslent, nec impetrassent, hanc, ut interpre-
+tebantur, injuriam ulcisci, & vi tollere, quod opta-
+bant, paratos nunc advenisse: Actos impotentia vin-
+dictæ, de more, etiam in communi calamitate se
+ipsam negligentis, tantummodo ut alteri, quem odit,
+noceat.
+Absque injuriâ cogitari simul potuit æmulorum
+invidiam, quâ Europæos literati indigenæ alijque
+complures insequuntur, fomitem hujus conjuratio-
+nis fuisse: quod neminem in communi calamitate
+vellent esse felicem; minus illum, cui nunquam se-
+riò favissent. Et verò satis intelligi nunquam po-
+tuit, unde Pequini tantò æstu decertatum fit, contra
+Patres ob suscœptam Astronomiæ restitutionem
+( quam rem opportunissimam fini Divinæ legis pro-
+movendæ, & Societatis instituto propriam præ occu-
+pationibus alijs hic terrarum delegerant ) cùm tamen
+alibi per hoc imperium, atque in urbibus dignitate
+ac literis æquè florentibus ijdem summo in pretio
+eâdem, ex Astrorum ac cœli scientiæ causâ semper
+fuerint. Post persecutionem quæ Patribus initio in
+Regnum ingressis incubuit, quâ Pater Alphonsus
+Vanchoni flagellis cæsus, reliqui Pequinenses Socij
+Regno ejecti sunt,, raris tempestatibus acta fuit.
+Christiana res; quamvis catalogus librorum Mathe-
+maticorum, & instrumenta artis à Patre Nicolao
+Tri-
+[BSB p. 105]
+apud Chinenses, Caput IX.
+83
+Trigautio & Patre Adamo Schall, confecta in Xensy
+Provincia fuerint evulgata, quin etiam Pequinum
+translata, Licuit tùm ut ipsi narrant, cuilibet sub si-
+cu, & sub vite sua securum degere. Incredibile est
+quanta cum humanitate Patrem Adamum, posteà
+Pequinum evocatum Xensientes prosecuti sint Magi-
+stratus Provinciæ & Gubernatores urbis in quâ hæse-
+rat, certatim advolantes gratulabantur: non conten-
+ti lecticam, quâ deveheretur, viaticum & jumenta
+ministrasse, ipsi quoque discedentem honoris gratiâ
+inter faustas acclamationes deducebant ad stadia ali-
+quot comitati. At ubi in Regia res geri cœpta est,
+momento exarsit incendium & pertinax in exitium
+æmulatio. Valuit tamen hic ipse livor, & consecu-
+ta exinde insectatio literatorum Pequinensium ad
+rei Christianæ augmentum. Divulgabatur Patrum
+nomen toto imperio; felix Astronomicarum opera-
+rum successus, æmulorum profligatio, Regia enco-
+mia, per Provincias laudata instaurati Calendarij
+novitas omnium ore celebrabatur: Ipsi Indigenæ
+melioris animi, chriis atque orationibus in lucem
+editis probabant gloriosos pro Republica labores
+susceptos. Atque his tanquam venis deferebatur è
+corde Dei Præconum doctrinæ sanioris sanguis, ac
+spiritus, fecundandis quaquaversum per vastisimum
+imperium quotidie subnascentibus germinibus, &
+augendo firmandoque populo nominis Christiani.
+Satis copiosa Ecclesiarum & Residentiarum So-
+cietatis circa annum quinquagesimum quartum supra
+millesimum ac sexcentesimum messis visa fuit P.Marti-
+no Martini; quando in suo commentariolo tum Ro-
+mæ edito scripsit, anno decimo septimo sæculi cur-
+rentis ante cœptam correctionem Calendarij uno,
+fuisse apud Chinenses recensita Christianorum tre-
+decim
+[BSB p. 106]
+84 De initio & progressu Missionis Soc: Iesu
+decim millia. Numerus hic sæculi anno quinquage-
+simo ad centum quinquaginta millia excrevit; factus
+intra annos viginti decuplò major, quam fuerit ante-
+cedentibus quadraginta annis cum eâdem ferè ope-
+rariorum raritate. Hoc ipsum Pequinense solum
+quasi arenosum & sterile vix centum inferebat ærario
+divino quotannis; eò quòd ex omni Provincia ad Cu-
+riam affluentes colluviem faciant minùs attentam
+rebus serijs, aptamque religioni. Postquam tamen,
+ab aliud velut agentibus sub splendido pallio astro.
+rum Divina communicata sunt; quotannis Dei pen-
+sum adeò multiplicatum lætissimi viderunt Patres;
+ut suprà sexcentos & septingentos baptizatos excur-
+rerit.
